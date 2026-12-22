@@ -82,6 +82,9 @@ def test_hash_refuses_what_it_cannot_cover(tmp_path: Path) -> None:
         sha256_path(tmp_path / "gone")
     (tmp_path / "real").mkdir()
     (tmp_path / "folder").mkdir()
-    (tmp_path / "folder" / "link").symlink_to(tmp_path / "real")
+    try:
+        (tmp_path / "folder" / "link").symlink_to(tmp_path / "real")
+    except OSError:
+        pytest.skip("this Windows account may not create links")
     with pytest.raises(ValueError, match="link"):
         sha256_path(tmp_path / "folder")

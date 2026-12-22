@@ -1,5 +1,6 @@
 """One round through the five fake stages, talking only through files."""
 
+import re
 import shutil
 from collections.abc import Callable
 from pathlib import Path
@@ -102,5 +103,7 @@ def test_missing_output_stops_the_next_stage(
     shutil.rmtree(path) if path.is_dir() else path.unlink()
 
     stage = reader.removeprefix("next ")
-    with pytest.raises(FileNotFoundError, match=f"^{stage} needs .*{output}.*run {writer} first"):
+    with pytest.raises(FileNotFoundError) as error:
         runs[reader]()
+    message = str(error.value).replace("\\", "/")  # Windows paths
+    assert re.search(f"^{stage} needs .*{output}.*run {writer} first", message)

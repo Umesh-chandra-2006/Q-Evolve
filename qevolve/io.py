@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import shutil
+import time
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
@@ -22,6 +23,18 @@ def _remove(path: Path) -> None:
         path.unlink(missing_ok=True)
 
 
+def _replace(source: Path, target: Path) -> None:
+    """Rename, retrying for about 3 s: on Windows a scanner can briefly hold a new file open."""
+    for attempt in range(8):
+        try:
+            os.replace(source, target)
+            return
+        except PermissionError:
+            if os.name != "nt" or attempt == 7:
+                raise
+            time.sleep(0.025 * 2**attempt)
+
+
 @contextmanager
 def atomic_path(path: Path) -> Iterator[Path]:
     """Yield a temporary path for a file or folder; rename it to `path` if the block succeeds."""
@@ -32,7 +45,7 @@ def atomic_path(path: Path) -> Iterator[Path]:
         yield tmp
         if path.is_dir():  # a rename cannot replace a non-empty folder
             _remove(path)
-        os.replace(tmp, path)
+        _replace(tmp, path)
     finally:
         _remove(tmp)
 
