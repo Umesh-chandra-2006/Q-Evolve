@@ -11,9 +11,9 @@ M4's tasks are shared out as the Plan tab's three-person fallback says: tax work
 ## Jaswanth (M1, Evolution)
 
 Week 1, 21 to 27 Dec
-- [ ] P0.1 Repo skeleton. needs: none
-- [ ] N1 Contracts. needs: P0.1
-- [ ] P0.2 Environment report. needs: P0.1
+- [x] P0.1 Repo skeleton. needs: none
+- [x] N1 Contracts. needs: P0.1
+- [x] P0.2 Environment report. needs: P0.1
 - [ ] (human) GPU source settled, NVIDIA driver 580 or newer. by 27 Dec
 
 Week 2, 28 Dec to 3 Jan
