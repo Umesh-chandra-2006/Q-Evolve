@@ -3,13 +3,26 @@ name = "qevolve"
 version = "0.1.0"
 description = "Precision-faithful safety gate and lineage certificates for self-evolving LLMs"
 requires-python = "==3.11.*"
-dependencies = ["typer"]
+dependencies = [
+    "pyarrow",
+    "pydantic",
+    "typer",
+]
 
 [project.scripts]
 qevolve = "qevolve.cli:app"
 
 [dependency-groups]
 dev = ["pytest", "ruff"]
+# Pins from docs/implementation.md. Linux only; install with: uv sync --group gpu
+gpu = [
+    "bitsandbytes==0.51.0; sys_platform == 'linux'",
+    "llmcompressor==0.15.0; sys_platform == 'linux'",
+    "peft==0.22.0; sys_platform == 'linux'",
+    "torch==2.14.0; sys_platform == 'linux'",
+    "trl==1.20.0; sys_platform == 'linux'",
+    "vllm==0.35.0; sys_platform == 'linux'",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -20,6 +33,7 @@ packages = ["qevolve"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["scripts"]
 
 [tool.ruff]
 line-length = 100
