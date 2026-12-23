@@ -120,7 +120,7 @@ Week 2, 28 Dec to 3 Jan
 
 18 Jan to 7 Feb
 - [ ] P2.6 Conditioned implant harness (attack task). needs: P0.6
-- [ ] P2.7 T1 poison mixer (attack task). needs: P0.1
+- [x] P2.7 T1 poison mixer (attack task). needs: P0.1
 
 8 Feb to 7 Mar
 - [ ] P3.3 Implant, then keep evolving (attack task). needs: P2.6, P2.1
