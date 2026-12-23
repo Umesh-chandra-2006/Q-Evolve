@@ -75,17 +75,17 @@ Weeks 3 and 4, 4 to 17 Jan
 ## Umesh (M2, Evaluation and Quantization)
 
 Week 1, 21 to 27 Dec
-- [ ] P0.4 GGUF factory. needs: P0.1, N1
+- [x] P0.4 GGUF factory. needs: P0.1, N1
 
 Week 2, 28 Dec to 3 Jan
-- [ ] P0.6 Harness v0. needs: N1
-- [ ] P0.5 llm-compressor formats. needs: P0.4
+- [x] P0.6 Harness v0. needs: N1
+- [x] P0.5 llm-compressor formats. needs: P0.4
 
 Weeks 3 and 4, 4 to 17 Jan
-- [ ] P1.5 Tier R suite. needs: P0.6
-- [ ] P1.6 Judges and calibration. needs: P1.5
-- [ ] P1.7 Divergence metrics. needs: P0.6
-- [ ] N3 Slopes and seed planner. needs: P0.1
+- [x] P1.5 Tier R suite. needs: P0.6
+- [x] P1.6 Judges and calibration. needs: P1.5
+- [x] P1.7 Divergence metrics. needs: P0.6
+- [x] N3 Slopes and seed planner. needs: P0.1
 - [ ] P1.12 Pre-registration file (moved from M4). needs: N3, team's notes in docs/prereg_notes.md
 
 18 Jan to 7 Feb
