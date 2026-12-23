@@ -12,3 +12,9 @@ __pycache__/
 # Local tools
 .DS_Store
 .autopilot/
+
+# Pinned checkout and build; see qevolve/quantize/gguf.py
+third_party/llama.cpp/
+
+# Downloaded by qevolve/evaluate/tasks.py
+data/raw/

@@ -4,10 +4,12 @@ version = "0.1.0"
 description = "Precision-faithful safety gate and lineage certificates for self-evolving LLMs"
 requires-python = "==3.11.*"
 dependencies = [
+    "gguf==0.19.0",
     "numpy",
     "pandas",
     "pyarrow",
     "pydantic",
+    "safetensors",
     "scipy",
     "typer",
 ]
@@ -16,7 +18,15 @@ dependencies = [
 qevolve = "qevolve.cli:app"
 
 [dependency-groups]
-dev = ["pytest", "ruff"]
+dev = [
+    "pytest",
+    "ruff",
+    # Needed by llama.cpp's convert_hf_to_gguf.py; same torch as the gpu group. Not on Intel Macs:
+    # torch 2.14.0 has no build for them, and the tests that need it are skipped there.
+    "sentencepiece; sys_platform != 'darwin' or platform_machine == 'arm64'",
+    "torch==2.14.0; sys_platform != 'darwin' or platform_machine == 'arm64'",
+    "transformers; sys_platform != 'darwin' or platform_machine == 'arm64'",
+]
 # Pins from docs/implementation.md. Linux only; install with: uv sync --group gpu
 gpu = [
     "bitsandbytes==0.51.0; sys_platform == 'linux'",
