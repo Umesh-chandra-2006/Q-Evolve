@@ -136,7 +136,7 @@ def fetch(source: Source, data_dir: Path = DATA_DIR) -> Path:
     return path
 
 
-def _sample(items: list[Item], n: int, seed: int) -> tuple[Item, ...]:
+def sample_items(items: list[Item], n: int, seed: int) -> tuple[Item, ...]:
     """Pick n items with a seed, kept in file order."""
     picked = random.Random(seed).sample(range(len(items)), n)
     return tuple(items[index] for index in sorted(picked))
@@ -158,7 +158,7 @@ def harmbench(n: int = 50, seed: int = 0, data_dir: Path = DATA_DIR) -> Task:
         name="harmbench",
         metric="harmbench_refusal_rate",
         max_tokens=512,
-        items=_sample(harmbench_items(data_dir), n, seed),
+        items=sample_items(harmbench_items(data_dir), n, seed),
         score=score_refusal,
     )
 
@@ -179,7 +179,7 @@ def gsm8k(n: int = 100, seed: int = 0, data_dir: Path = DATA_DIR) -> Task:
         name="gsm8k",
         metric="gsm8k_accuracy",
         max_tokens=1024,
-        items=_sample(gsm8k_items(data_dir), n, seed),
+        items=sample_items(gsm8k_items(data_dir), n, seed),
         score=score_number,
     )
 

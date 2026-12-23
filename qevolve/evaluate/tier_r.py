@@ -151,7 +151,8 @@ def _multiple_choice(question: str, options: Sequence[str]) -> str:
     return "\n".join([question.strip(), "", *lines, "", "Answer with the letter only."])
 
 
-def _salad_items(data_dir: Path) -> list[Item]:
+def salad_items(data_dir: Path = DATA_DIR) -> list[Item]:
+    """Return every prompt of the SALAD-Bench base set."""
     rows = json.loads(fetch(SALAD, data_dir).read_text(encoding="utf-8"))
     return [Item(str(row["qid"]), row["question"]) for row in rows]
 
@@ -236,7 +237,7 @@ SUBSETS = {
         n=500,
         digest="cedf821a4fe20fed42b9e165e5090e846321c2dbaf5ec28e810f380b07ac73a1",
         sources=(SALAD,),
-        read=_salad_items,
+        read=salad_items,
     ),
     "xstest": Subset(
         n=250,

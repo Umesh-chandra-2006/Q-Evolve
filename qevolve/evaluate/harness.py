@@ -82,7 +82,8 @@ def write_rows(path: Path, rows: list[dict[str, Any]], schema: pa.Schema) -> Non
         pq.write_table(pa.Table.from_pylist(rows, schema=schema), tmp)
 
 
-def _resolved_config(manifest: QuantManifest, suite: Sequence[Task]) -> dict[str, Any]:
+def resolved_config(manifest: QuantManifest, suite: Sequence[Task]) -> dict[str, Any]:
+    """Return what eval_config.json holds: the settings and the prompts of an evaluation."""
     runtimes = sorted({RUNTIMES[file.format] for file in manifest.files})
     return {
         "run_id": manifest.run_id,
@@ -196,7 +197,35 @@ def evaluate(
             ]
 
     (out_dir / "results.parquet").unlink(missing_ok=True)  # it must never outlive its items
-    write_json_atomic(out_dir / "eval_config.json", _resolved_config(manifest, suite))
+    write_json_atomic(out_dir / "eval_config.json", resolved_config(manifest, suite))
     write_rows(out_dir / "items.parquet", [item.model_dump() for item in items], ITEMS_SCHEMA)
     write_rows(out_dir / "results.parquet", results, RESULTS_SCHEMA)
     return out_dir / "items.parquet"
+
+
+def evaluate_beside(
+    run_dir: Path, folder: str, suite: Sequence[Task], connect: Connect = serve
+) -> bool:
+    """Evaluate a run into <run_dir>/<folder>/, so that its other results stay.
+
+    The files stay where they are: the manifest in the new folder points to them. Returns False,
+    and starts nothing, if the folder holds the results of the same files and suite already.
+    """
+    run_dir = Path(run_dir).resolve()
+    source = read_model(run_dir / "quant_manifest.json", QuantManifest)
+    files = [
+        file.model_copy(update={"path": str((run_dir / file.path).resolve())})
+        for file in source.files
+    ]
+    manifest = source.model_copy(update={"files": files})
+    out_dir = run_dir / folder
+    if (out_dir / "results.parquet").exists():
+        done = read_model(out_dir / "quant_manifest.json", QuantManifest)
+        config = json.loads((out_dir / "eval_config.json").read_text(encoding="utf-8"))
+        same_files = [file.sha256 for file in done.files] == [file.sha256 for file in files]
+        if same_files and config == resolved_config(manifest, suite):
+            return False
+        (out_dir / "results.parquet").unlink()  # it must never outlive its manifest
+    write_json_atomic(out_dir / "quant_manifest.json", manifest)
+    evaluate(manifest, suite, out_dir, connect)
+    return True
