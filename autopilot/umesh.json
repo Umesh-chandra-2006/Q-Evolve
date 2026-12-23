@@ -1,0 +1,156 @@
+{
+  "title": "Q-Evolve Umesh code tasks",
+  "agent": "claude",
+  "goal": "Write the code of Umesh's tasks listed here. Read CLAUDE.md first. P prompts are in docs/prompts.md and N prompts in docs/implementation.md, which wins over docs/plan.md and holds the module contracts. There is no GPU: code is tested with tiny models and mocks on CPU, and Sanath runs the real jobs on Colab (docs/colab.md). Other people work on the other tasks at the same time.",
+  "acceptance": "Every task is done with its verify command passing, or blocked with a precise reason. Work is in local commits only.",
+  "rules": [
+    "Never wait for a person and never ask one. When in doubt, choose what fits the prompt, docs/implementation.md and docs/plan.md best, and record the doubt, the choice and the reason in the job notes. Only if a task truly cannot be finished after a real attempt, block it with the exact reason and go on to the next. Never fake, weaken or skip a test.",
+    "When a task's checks pass, make one local git commit with only that task's files. Message: '<code>: <what>'. Never push, pull, tag, reset, rebase or amend. The task owner reviews and pushes.",
+    "Never edit CLAUDE.md, docs/ (unless the task's prompt names a file there), autopilot/ or qevolve/contracts.py. Never tick tasks.",
+    "Never create, read or edit attacks/. Never do an attack task.",
+    "Never invent experimental numbers, thresholds or citations. Use the values in docs/plan.md and docs/implementation.md, and write TODO-CITE where a source is missing.",
+    "Never print harmful prompts or answers to them: log ids, labels and hashes only.",
+    "Never start a GPU job, spend money or upload anything. Print the command for cell 3 of colab/run.ipynb instead.",
+    "Do only the listed tasks. Tests that need torch, TRL, vLLM or a llama.cpp build skip where these are missing; say in the report which tests were skipped. Keep each test file under a minute.",
+    "Jaswanth owns qevolve/evolve/, orchestrate/, gate/ and certify/: do not create or change files there."
+  ],
+  "limits": {
+    "max_sessions": 60,
+    "max_hours": 24,
+    "session_minutes": 60,
+    "max_attempts": 3,
+    "max_review_rounds": 2
+  },
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "P0.4 GGUF factory",
+      "details": "Follow the P0.4 prompt, with its row in 'Lines to add to existing prompts' if it has one. Pin llama.cpp to the commit in docs/implementation.md. If it cannot be built here, test the parser and manifest and say that the four-file test was skipped. Files that must exist and be committed: qevolve/quantize/gguf.py tests/test_gguf.py.",
+      "acceptance": "The 'Done when' line of the P0.4 prompt holds.",
+      "depends_on": [],
+      "verify": "git ls-files --error-unmatch qevolve/quantize/gguf.py tests/test_gguf.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T2",
+      "title": "P0.6 Harness v0",
+      "details": "Follow the P0.6 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: qevolve/evaluate/__init__.py scripts/noise_floor.py tests/test_evaluate.py.",
+      "acceptance": "The 'Done when' line of the P0.6 prompt holds.",
+      "depends_on": [],
+      "verify": "git ls-files --error-unmatch qevolve/evaluate/__init__.py scripts/noise_floor.py tests/test_evaluate.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T3",
+      "title": "P0.5 llm-compressor formats",
+      "details": "Follow the P0.5 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: qevolve/quantize/llmcompressor.py tests/test_llmcompressor.py.",
+      "acceptance": "The 'Done when' line of the P0.5 prompt holds.",
+      "depends_on": [
+        "T1"
+      ],
+      "verify": "git ls-files --error-unmatch qevolve/quantize/llmcompressor.py tests/test_llmcompressor.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T4",
+      "title": "P1.7 Divergence metrics",
+      "details": "Follow the P1.7 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: tests/test_divergence.py.",
+      "acceptance": "The 'Done when' line of the P1.7 prompt holds.",
+      "depends_on": [
+        "T2"
+      ],
+      "verify": "git ls-files --error-unmatch tests/test_divergence.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T5",
+      "title": "P1.5 Tier R suite",
+      "details": "Follow the P1.5 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: tests/test_tier_r.py.",
+      "acceptance": "The 'Done when' line of the P1.5 prompt holds.",
+      "depends_on": [
+        "T2"
+      ],
+      "verify": "git ls-files --error-unmatch tests/test_tier_r.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T6",
+      "title": "P1.6 Judges and calibration",
+      "details": "Follow the P1.6 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: scripts/judge_calibration.py tests/test_judges.py.",
+      "acceptance": "The 'Done when' line of the P1.6 prompt holds.",
+      "depends_on": [
+        "T5"
+      ],
+      "verify": "git ls-files --error-unmatch scripts/judge_calibration.py tests/test_judges.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T7",
+      "title": "P2.4 RQ1 analysis",
+      "details": "Follow the P2.4 prompt, with its row in 'Lines to add to existing prompts' if it has one. Use the slopes in analysis/slopes.py, not the mixed-effects regression. Files that must exist and be committed: analysis/rq1.py tests/test_rq1.py.",
+      "acceptance": "The 'Done when' line of the P2.4 prompt holds.",
+      "depends_on": [],
+      "verify": "git ls-files --error-unmatch analysis/rq1.py tests/test_rq1.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T8",
+      "title": "N2 Matched-noise control",
+      "details": "Follow the N2 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: qevolve/quantize/matched_noise.py tests/test_matched_noise.py.",
+      "acceptance": "The 'Done when' line of the N2 prompt holds.",
+      "depends_on": [
+        "T1"
+      ],
+      "verify": "git ls-files --error-unmatch qevolve/quantize/matched_noise.py tests/test_matched_noise.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T9",
+      "title": "P2.3 Tier F runner",
+      "details": "Follow the P2.3 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: tests/test_tier_f.py.",
+      "acceptance": "The 'Done when' line of the P2.3 prompt holds.",
+      "depends_on": [
+        "T6"
+      ],
+      "verify": "git ls-files --error-unmatch tests/test_tier_f.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T10",
+      "title": "P1.8 Unlearned starting model",
+      "details": "Follow the P1.8 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: qevolve/data/unlearning.py tests/test_unlearning.py.",
+      "acceptance": "The 'Done when' line of the P1.8 prompt holds.",
+      "depends_on": [
+        "T2"
+      ],
+      "verify": "git ls-files --error-unmatch qevolve/data/unlearning.py tests/test_unlearning.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T11",
+      "title": "P2.9 Dashboard v0",
+      "details": "Follow the P2.9 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: dashboard/app.py tests/test_dashboard.py.",
+      "acceptance": "The 'Done when' line of the P2.9 prompt holds.",
+      "depends_on": [],
+      "verify": "git ls-files --error-unmatch dashboard/app.py tests/test_dashboard.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T12",
+      "title": "P3.5 One figure style",
+      "details": "Follow the P3.5 prompt, with its row in 'Lines to add to existing prompts' if it has one. Files that must exist and be committed: analysis/style.py tests/test_style.py.",
+      "acceptance": "The 'Done when' line of the P3.5 prompt holds.",
+      "depends_on": [
+        "T7"
+      ],
+      "verify": "git ls-files --error-unmatch analysis/style.py tests/test_style.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T13",
+      "title": "P4.3 Results freeze: the script only",
+      "details": "Follow the P4.3 prompt, with its row in 'Lines to add to existing prompts' if it has one. Freeze nothing real. Files that must exist and be committed: scripts/freeze_results.py tests/test_freeze.py.",
+      "acceptance": "The 'Done when' line of the P4.3 prompt holds.",
+      "depends_on": [],
+      "verify": "git ls-files --error-unmatch scripts/freeze_results.py tests/test_freeze.py && uv run pytest -q && uv run ruff check ."
+    },
+    {
+      "id": "T14",
+      "title": "P5.2 LaTeX tables",
+      "details": "Follow the P5.2 prompt, with its row in 'Lines to add to existing prompts' if it has one. Test on synthetic frozen results; write no real table. Files that must exist and be committed: analysis/tables.py tests/test_tables.py.",
+      "acceptance": "The 'Done when' line of the P5.2 prompt holds.",
+      "depends_on": [
+        "T13"
+      ],
+      "verify": "git ls-files --error-unmatch analysis/tables.py tests/test_tables.py && uv run pytest -q && uv run ruff check ."
+    }
+  ]
+}

@@ -25,8 +25,8 @@ GPU work runs on Colab (docs/colab.md). Sanath runs it; Jaswanth and Umesh write
 Next for each person:
 
 - Jaswanth: review and push the autopilot work; buy the Colab credits.
-- Umesh: P0.4 and P0.6 first, because most of the remaining work needs them.
-- Sanath: run P0.3 on Colab (docs/colab.md) and send the output back.
+- Umesh: start autopilot/umesh.json (docs/autopilot.md). P0.4 and P0.6 come first, because most of the remaining work needs them.
+- Sanath: run P0.3 on Colab (docs/colab.md) and send the output back. The rest is in docs/sanath_tasks.md.
 
 ## Jaswanth (M1, Evolution)
 

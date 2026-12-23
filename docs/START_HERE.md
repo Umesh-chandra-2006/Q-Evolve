@@ -6,6 +6,8 @@ After each task: review the diff, run the check it printed, commit and push, the
 
 GPU jobs run on Colab, by Sanath: see docs/colab.md.
 
+To let autopilot do your tasks one after another instead, see docs/autopilot.md.
+
 ## Jaswanth
 
 ```text
