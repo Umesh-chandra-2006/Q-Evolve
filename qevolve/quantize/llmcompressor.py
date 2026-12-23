@@ -116,7 +116,7 @@ def tensor_type_counts(folder: Path) -> dict[str, int]:
     return dict(counts)
 
 
-def _tool_versions() -> dict[str, str]:
+def tool_versions() -> dict[str, str]:
     """Return the versions that decide the result; a missing or wrong llm-compressor raises."""
     try:
         found = metadata.version("llmcompressor")
@@ -193,7 +193,7 @@ def build_llmcompressor(
     if not formats or not set(formats) <= RECIPES.keys():
         raise ValueError(f"formats must be from {list(RECIPES)}, not {list(formats)}")
     samples = read_calibration(calibration)
-    versions = _tool_versions()
+    versions = tool_versions()
     (out_dir / "logs").mkdir(parents=True, exist_ok=True)
     (out_dir / MANIFEST).unlink(missing_ok=True)
 

@@ -199,3 +199,9 @@ def test_missing_llama_cpp_is_a_clear_error(tmp_path: Path) -> None:
     (tmp_path / "config.json").write_text("{}")
     with pytest.raises(FileNotFoundError, match="no llama.cpp checkout"):
         build_gguf(tmp_path, tmp_path / "files", llama_cpp=tmp_path)
+
+
+def test_a_format_that_is_not_gguf_is_refused(tmp_path: Path) -> None:
+    (tmp_path / "config.json").write_text("{}")
+    with pytest.raises(ValueError, match="formats must be from"):
+        build_gguf(tmp_path, tmp_path / "files", formats=["awq_w4a16"])

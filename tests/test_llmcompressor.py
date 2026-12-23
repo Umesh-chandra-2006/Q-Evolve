@@ -75,7 +75,7 @@ def calls(monkeypatch: pytest.MonkeyPatch) -> list[dict[str, Any]]:
         log.write_text("done")
 
     monkeypatch.setattr(factory, "_compress", compress)
-    monkeypatch.setattr(factory, "_tool_versions", lambda: VERSIONS)
+    monkeypatch.setattr(factory, "tool_versions", lambda: VERSIONS)
     return seen
 
 
@@ -153,7 +153,7 @@ def test_failed_build_leaves_no_manifest(
 def test_another_llmcompressor_version_is_refused(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(metadata, "version", lambda name: "0.16.0")
     with pytest.raises(RuntimeError, match="llmcompressor is 0.16.0, but the pin is 0.15.0"):
-        factory._tool_versions()
+        factory.tool_versions()
 
 
 def test_calibration_file_is_the_same_every_time(

@@ -15,6 +15,7 @@ import re
 import subprocess
 import sys
 from collections import Counter
+from collections.abc import Collection
 from pathlib import Path
 
 from gguf import GGUFReader
@@ -113,7 +114,7 @@ def _find_quantizer(llama_cpp: Path) -> Path:
     raise FileNotFoundError(f"{name} is not built in {folder}: see {__file__} for setup")
 
 
-def _run_logged(command: list[str], log: Path) -> str:
+def run_logged(command: list[str], log: Path) -> str:
     """Run a tool with all its output saved in `log`; return the output."""
     env = os.environ | {"HF_HUB_OFFLINE": "1", "PYTHONIOENCODING": "utf-8"}
     with log.open("wb") as file:
@@ -123,14 +124,22 @@ def _run_logged(command: list[str], log: Path) -> str:
     return log.read_text(encoding="utf-8", errors="replace")
 
 
-def build_gguf(merged_dir: Path, out_dir: Path, llama_cpp: Path = LLAMA_CPP) -> GgufManifest:
-    """Write the F16, Q8_0, Q4_K_M and Q4_0 files, their logs and manifest.json to `out_dir`.
+def build_gguf(
+    merged_dir: Path,
+    out_dir: Path,
+    llama_cpp: Path = LLAMA_CPP,
+    formats: Collection[Format] = tuple(QUANTIZED),
+) -> GgufManifest:
+    """Write the F16 file, the quantized files, their logs and manifest.json to `out_dir`.
 
+    The F16 file is always built: the others are made from it and compared with it.
     manifest.json is written last, so its presence proves that the build finished.
     """
     merged_dir, out_dir = Path(merged_dir), Path(out_dir)
     if not (merged_dir / "config.json").is_file():
         raise FileNotFoundError(f"{merged_dir} is not a merged checkpoint: no config.json")
+    if not set(formats) <= QUANTIZED.keys():
+        raise ValueError(f"formats must be from {list(QUANTIZED)}, not {list(formats)}")
     commit = _checked_out_commit(llama_cpp)
     quantizer = _find_quantizer(llama_cpp)
     (out_dir / "logs").mkdir(parents=True, exist_ok=True)
@@ -154,13 +163,15 @@ def build_gguf(merged_dir: Path, out_dir: Path, llama_cpp: Path = LLAMA_CPP) -> 
     flags = ["--outtype", "f16"]
     converter = [sys.executable, str(llama_cpp / "convert_hf_to_gguf.py"), str(merged_dir)]
     with atomic_path(f16) as tmp:
-        _run_logged([*converter, *flags, "--outfile", str(tmp)], log)
+        run_logged([*converter, *flags, "--outfile", str(tmp)], log)
     files = [describe(f16, "fp16_gguf", flags, log, [])]
 
     for fmt, (ggml_type, flags) in QUANTIZED.items():
+        if fmt not in formats:
+            continue
         path, log = out_dir / f"model-{fmt}.gguf", out_dir / "logs" / f"{fmt}.log"
         with atomic_path(path) as tmp:
-            text = _run_logged([str(quantizer), *flags, str(f16), str(tmp), ggml_type], log)
+            text = run_logged([str(quantizer), *flags, str(f16), str(tmp), ggml_type], log)
             built = _BUILD_COMMIT.search(text)
             if built is None or not commit.startswith(built[1]):
                 found = built[1] if built else "an unknown commit"
