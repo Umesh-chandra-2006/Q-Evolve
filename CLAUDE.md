@@ -10,14 +10,17 @@ docs/implementation.md overrides docs/plan.md wherever they differ.
 ## Team
 - Jaswanth: M1, project lead and Evolution lead
 - Umesh: M2, Evaluation and Quantization lead
-- Sanath: M3, Security and Gate lead
+- Sanath: M3, Security lead; runs every GPU job on Colab (docs/colab.md)
+Jaswanth and Umesh write the code. Jaswanth also owns the gate and certificate code.
 There is no M4. Each person's task queue, with M4's tasks shared out, is in docs/progress.md.
 
 ## Hard rules
-- Never edit docs/progress.md; the task owner ticks it after review.
-- Never run git commit, git push, git tag or anything that rewrites history. Leave changes for review.
+- Never edit docs/progress.md unless its task owner asks in the session; the owner ticks it after review.
+- Never run git commit, git push or git tag unless the task owner asks in the session or the job's rules allow it.
+  Never rewrite history.
 - Do only the task in the prompt. If something else looks broken, report it; do not fix it.
 - Never start a GPU job expected to run longer than 15 minutes. Print the exact command instead.
+  There is no GPU machine: GPU commands must work from cell 3 of colab/run.ipynb.
 - Never write, guess or fill in experimental numbers in code comments, docs, slides or the paper.
   Numbers come only from runs/*/results.parquet through scripts in analysis/.
 - Never add a citation you were not given. Write TODO-CITE and say so.
@@ -56,4 +59,4 @@ uv run qevolve --help        CLI
 1. Tests added or updated, and passing locally.
 2. ruff clean.
 3. A short summary: files changed, how to verify, anything uncertain.
-4. Nothing committed or pushed.
+4. Nothing committed or pushed, unless the task owner asked for it.

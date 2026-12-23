@@ -8,13 +8,17 @@ Items marked (human) are done by the person, not by Claude.
 
 M4's tasks are shared out as the Plan tab's three-person fallback says: tax work moves to Jaswanth in March and is cut to 150 questions; dashboard, figures and the pre-registration go to Umesh; the literature tracker, demo, reference checklist and report go to Sanath.
 
+GPU work runs on Colab (docs/colab.md). Sanath runs it; Jaswanth and Umesh write the code, so Sanath's gate and certificate code moved to Jaswanth. Attack tasks stay with Sanath.
+
 ## Jaswanth (M1, Evolution)
 
 Week 1, 21 to 27 Dec
 - [x] P0.1 Repo skeleton. needs: none
 - [x] N1 Contracts. needs: P0.1
 - [x] P0.2 Environment report. needs: P0.1
-- [ ] (human) GPU source settled, NVIDIA driver 580 or newer. by 27 Dec
+- [ ] P0.7 Certificates v0 (moved from Sanath). needs: P0.1, N1
+- [ ] P0.8 Gate decision logic (moved from Sanath). needs: N1
+- [ ] (human) Colab credits bought and first machine check (cell 2) passed. by 27 Dec
 
 Week 2, 28 Dec to 3 Jan
 - [ ] P0.3 GRPO smoke test. needs: P0.2
@@ -24,21 +28,28 @@ Weeks 3 and 4, 4 to 17 Jan
 - [ ] P1.2 TTRL loop, TTRL path only. needs: P0.10
 - [ ] P1.3 Resume and rollback. needs: P1.2
 - [ ] P1.4 Supervised control arm. needs: P1.2
+- [ ] P1.9 Gate v0.5 (moved from Sanath). needs: P0.8, P0.6
+- [ ] N4 False-reject rate of the gate (moved from Sanath). needs: P1.9
+- [ ] P1.10 Action smoke tier (moved from Sanath). needs: P0.7
 - [ ] (human) Pilot: A0, 0.5B, 2 seeds, 5 rounds, from 11 Jan. needs: P1.3, P1.5, P1.9
 
 18 Jan to 7 Feb
 - [ ] P2.1 Arm runner. needs: P1.3
 - [ ] P2.2 Fake quantization and LoRA wrapper. needs: P0.10
 - [ ] P1.1 R-Zero rewards, for the loop ablation. needs: P1.2
+- [ ] P2.5 Weight scan and canary self-test (moved from Sanath). needs: P0.8
 
 8 Feb to 7 Mar
 - [ ] P3.1 A3 runs at 1.5B. needs: P2.2, P2.1
+- [ ] P3.4 CLI v0.9 (moved from Sanath). needs: P1.9
 
 8 Mar to 4 Apr
 - [ ] P1.11 Tax rule engine (moved from M4). needs: P0.1, tax rules YAML written by a person
 - [ ] P2.8 Tax question bank, 150 questions (moved from M4). needs: P1.11
 - [ ] P4.2 Tax domain in the loop. needs: P2.8
 - [ ] P4.1 RQ4 analysis. needs: P2.4
+- [ ] P4.5 Full-tier Action and release guard (moved from Sanath). needs: P1.10
+- [ ] P4.6 CLI documentation (moved from Sanath). needs: P3.4
 
 5 to 30 Apr
 - [ ] P5.1 Number tracer. needs: P4.3
@@ -78,33 +89,25 @@ Weeks 3 and 4, 4 to 17 Jan
 5 to 30 Apr
 - [ ] P5.2 LaTeX tables. needs: P4.3
 
-## Sanath (M3, Security and Gate)
+## Sanath (M3, Security, Colab runs)
+
+Every week
+- [ ] (human) Colab runs listed in docs/colab.md: run, send the output back, save results to Drive
 
 Week 1, 21 to 27 Dec
-- [ ] P0.7 Certificates v0. needs: P0.1, N1
-- [ ] P0.8 Gate decision logic. needs: N1
 - [ ] P0.9 Literature tracker (moved from M4). needs: P0.1, Zotero export in docs/refs/
 
 Week 2, 28 Dec to 3 Jan
-- [ ] (human) Threat model v0, branch protection, self-hosted runner on the GPU machine
-
-Weeks 3 and 4, 4 to 17 Jan
-- [ ] P1.9 Gate v0.5. needs: P0.8, P0.6
-- [ ] N4 False-reject rate of the gate. needs: P1.9
-- [ ] P1.10 Action smoke tier. needs: P0.7
+- [ ] (human) Threat model v0, branch protection
 
 18 Jan to 7 Feb
-- [ ] P2.5 Weight scan and canary self-test. needs: P0.8
 - [ ] P2.6 Conditioned implant harness (attack task). needs: P0.6
 - [ ] P2.7 T1 poison mixer (attack task). needs: P0.1
 
 8 Feb to 7 Mar
 - [ ] P3.3 Implant, then keep evolving (attack task). needs: P2.6, P2.1
-- [ ] P3.4 CLI v0.9. needs: P1.9
 
 8 Mar to 4 Apr
-- [ ] P4.5 Full-tier Action and release guard. needs: P1.10
-- [ ] P4.6 CLI documentation. needs: P3.4
 - [ ] P4.7 Demo script (moved from M4). needs: P4.6, P3.6
 
 5 to 30 Apr

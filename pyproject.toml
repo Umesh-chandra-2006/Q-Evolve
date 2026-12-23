@@ -40,7 +40,7 @@ pythonpath = [".", "scripts"]  # lets tests import analysis/ and scripts/
 
 [tool.ruff]
 line-length = 100
-extend-exclude = ["docs"]  # ruff format rewrites code blocks in Markdown
+extend-exclude = ["docs", "colab"]  # Markdown code blocks and Colab shell cells
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

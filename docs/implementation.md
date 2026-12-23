@@ -151,6 +151,7 @@ These versions resolve together for Python 3.11 on Linux as of 17 December 2026.
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | commit `7b6f97fc` | The build used for the format tests on this page |
 
 - **GPU driver:** these wheels are built for CUDA 13, so the machine needs NVIDIA driver 580 or newer. Run `nvidia-smi` on the lab GPU before relying on it, and filter for it when renting.
+- **Colab:** there is no lab GPU, so GPU jobs run on Colab as docs/colab.md says. Use an L4 or A100; the driver there is checked by `scripts/env_report.py` on the first run. Where a prompt says GPU machine, self-hosted runner or lab GPU, use Colab; the self-hosted runner in P4.5 has no machine yet.
 - **Windows laptops:** work inside WSL2 Ubuntu. vLLM has no native Windows build.
 - **Upgrades:** only between phases, with the lockfile, the Docker image and the suite version changed together.
 
@@ -355,7 +356,7 @@ No paper found on 17 December 2026 measures the precision gap across self-evolut
 
 | Decision | Default if nobody decides | Owner | By |
 | --- | --- | --- | --- |
-| GPU source, with driver 580 or newer | Rent a 48 GB card with a spending cap | M1 | 27 Dec |
+| GPU source, with driver 580 or newer | Colab credits, run by Sanath; rent a card if Colab fails the machine check | M1 | 27 Dec |
 | Names for M2, M3 and M4 | None; week 1 cannot start without them | M1 | 20 Dec |
 | More 0.5B seeds in place of A1 at 1.5B | Yes | M1, M2 | 17 Jan |
 | Unlearning as a separate run | Yes, one 0.5B seed, about 16 GPU-hours from the buffer | M2 | 17 Jan |

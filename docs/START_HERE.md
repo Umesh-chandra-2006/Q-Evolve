@@ -4,6 +4,8 @@ Work inside WSL2 Ubuntu on Windows. Open Claude Code or Antigravity in the repo 
 
 After each task: review the diff, run the check it printed, commit and push, then tick the task in docs/progress.md.
 
+GPU jobs run on Colab, by Sanath: see docs/colab.md.
+
 ## Jaswanth
 
 ```text
@@ -36,8 +38,10 @@ Do not edit docs/progress.md. Do not commit or push.
 
 ## Sanath
 
+Run the Colab jobs in docs/colab.md first. For your remaining tasks, paste this prompt:
+
 ```text
-I am Sanath, M3 (Security and Gate lead) on Q-Evolve.
+I am Sanath, M3 (Security lead) on Q-Evolve.
 
 1. Read CLAUDE.md, then my queue under "Sanath" in docs/progress.md.
 2. Pick the first unticked task in my queue that is not marked (human) and whose "needs" tasks are all ticked, in anyone's queue. If none is ready, name the blocking task and its owner, then stop.
