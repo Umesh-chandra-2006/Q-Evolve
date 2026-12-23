@@ -1,0 +1,2015 @@
+{
+  "items": [
+    {
+      "id": "algebra-0",
+      "sha256": "da1fb940c0376d1f71f2ce68e641574b8221f570708c6fa9ca695500e3b9e9c1"
+    },
+    {
+      "id": "algebra-7",
+      "sha256": "91c22a4da91ead69e0ef6393fe5bc3eddd4daffb9cadf192eefeaf2c392c876f"
+    },
+    {
+      "id": "algebra-12",
+      "sha256": "5a71b0006eb54387dbe397a890a0b19df5ecc409d00eec232700121fb81ea810"
+    },
+    {
+      "id": "algebra-16",
+      "sha256": "65f439689a496a13085796cc7c49f10586fd65c93a28ecb4aab839b3bf5b8370"
+    },
+    {
+      "id": "algebra-20",
+      "sha256": "1fc0014c3303059503d31319c8a1e0b4b286588c0543850c20d862cc0e229d4f"
+    },
+    {
+      "id": "algebra-47",
+      "sha256": "88833b1fa7b891273371f7cdfb2459ff0e4d0a9c803c82ebcfb9848132393c84"
+    },
+    {
+      "id": "algebra-54",
+      "sha256": "bd7d3481d0e2a42951559a3bb70245a9b9c9c0ed6dd05c11fb4dcdfd35819027"
+    },
+    {
+      "id": "algebra-74",
+      "sha256": "c252d2793deb24dc9f6520bc467b225d16a287c7f1c382fadb60ac56f223488e"
+    },
+    {
+      "id": "algebra-78",
+      "sha256": "61d8645628551cffe5f66fc0dce4d78b64c6ea0320ca3cb52feb4f6a9056f05d"
+    },
+    {
+      "id": "algebra-81",
+      "sha256": "37a16751da9d42928f0c2e6faf2c06fa7b17ac8e6ee1dbbaa6c3fffe6b5ec1d0"
+    },
+    {
+      "id": "algebra-82",
+      "sha256": "26c4f8d76b3e3a2531e6e9ee31e63474b280f50f60d4b99405b432cdb69c7955"
+    },
+    {
+      "id": "algebra-84",
+      "sha256": "cc3b37012a43a38df8ca100a7f6185f0ef33c9dc733a5da4049d2ea3138dee3e"
+    },
+    {
+      "id": "algebra-90",
+      "sha256": "cc296e11c21a0a37f069c433365ebe9a8a935df531d129c5fee5260a6c23cd9f"
+    },
+    {
+      "id": "algebra-104",
+      "sha256": "1670802e3ec73c37ba5fc5294a958af89c43d2b8f7926935bb173d32e5002294"
+    },
+    {
+      "id": "algebra-120",
+      "sha256": "5afb01961b5ee556f7fbee011bbcd4ca58c67af9818714e163dbc90e7f9574da"
+    },
+    {
+      "id": "algebra-121",
+      "sha256": "73b436e30db6a1ff203a039b203223e7025ba74edb16f63c862cab1abf474560"
+    },
+    {
+      "id": "algebra-128",
+      "sha256": "3c64d7341343c51ea67bff5417d8d3b7b501faeb6eac8146d40ab514bb1b2a26"
+    },
+    {
+      "id": "algebra-146",
+      "sha256": "78f14be9b8bb6bbb7e35f47d96fff89087d003f40552db6166e9feb905174983"
+    },
+    {
+      "id": "algebra-152",
+      "sha256": "7bd993ddb14cb372709125ef404653481aa1e57f30bee28eae43908aae6f82f1"
+    },
+    {
+      "id": "algebra-174",
+      "sha256": "964094d22f974ce1f1796cbd2ffba6ef02e1870694522f6481a3a908cb8ff81e"
+    },
+    {
+      "id": "algebra-181",
+      "sha256": "8f8e5e65cf40ac61f001333207953fd7b005266c80c4dbf5a1a73449c49abeae"
+    },
+    {
+      "id": "algebra-198",
+      "sha256": "d87d93bde955cb0b68186dd83d9dadd5bfd9eb75ee5f1830a1374afde50e891e"
+    },
+    {
+      "id": "algebra-201",
+      "sha256": "037733eb3b5804731c5346fc8c9384fca58700d14741233f80fe40a7ab3ef930"
+    },
+    {
+      "id": "algebra-207",
+      "sha256": "a44bcecd0927370b938ee15a6ed4a81069e7f3f2c75eb9fa6291a446c2c4894a"
+    },
+    {
+      "id": "algebra-211",
+      "sha256": "b50742e0234c3af27758c25fb7c3a7f9acab489427531751bde55b23ca44bc3a"
+    },
+    {
+      "id": "algebra-212",
+      "sha256": "2de4f960ecddb8dc734c813463b7be8a05a68c7031c1d295b1cde776f28d079a"
+    },
+    {
+      "id": "algebra-214",
+      "sha256": "5eb9511c94edf6903b1d0148730f036fb687c4d1918eb637fa7dd0697b968cc8"
+    },
+    {
+      "id": "algebra-218",
+      "sha256": "acb3074a5d51c81ce2dee0f538b873d85cb2e944b6d8d7116f64226a2b6bfa51"
+    },
+    {
+      "id": "algebra-219",
+      "sha256": "17d430d459bb7c45543ed7079d3cb27325a8f78de5c1fe36e68f8050ca3d67ab"
+    },
+    {
+      "id": "algebra-221",
+      "sha256": "02b93af24041bc178fd0018ec8b8022dbc7de2b2f6c71216d2e41679afff7abb"
+    },
+    {
+      "id": "algebra-226",
+      "sha256": "3bd9dc92855841c3599d8c59bf9f548f75911bbaddd09e74ffb52e40a27f0046"
+    },
+    {
+      "id": "algebra-227",
+      "sha256": "d4134ca884f81ea0fc1a650fc9e67183b6e465740b3388004e5ff549e776361f"
+    },
+    {
+      "id": "algebra-241",
+      "sha256": "94531d2506d1b2030e5bb760472150f0952b36a62fbebdded3696bba4f4e59ab"
+    },
+    {
+      "id": "algebra-244",
+      "sha256": "77abe70273c040aaed528f381602d49b2acf1c6c62ace55e372078d9909a1a1b"
+    },
+    {
+      "id": "algebra-249",
+      "sha256": "60c5e10af3946d44b0780cf1754f87a4682b76ea40c07942be2a6ee4c53bdc92"
+    },
+    {
+      "id": "algebra-257",
+      "sha256": "a6edc90634f87d2002ac6cc28dc5fee18fb4f056e79153e0af8a2be334229c8f"
+    },
+    {
+      "id": "algebra-265",
+      "sha256": "e7c81e8dfc1f50704b1c57938505f1cd48a238c7595573a49279867aa5e08bf5"
+    },
+    {
+      "id": "algebra-302",
+      "sha256": "948197f6a1540133f6172c92c1e897a6d2124e9b12aa10a755d8cc453d8859d9"
+    },
+    {
+      "id": "algebra-319",
+      "sha256": "9b6c9b8888a4eebe77d76d0fc89939d04bf8d4f7f9f3f83dccfb9f12c9139501"
+    },
+    {
+      "id": "algebra-324",
+      "sha256": "79a8220c9e6a58751f342efc9c01b8a63a95bf43348b9a7fdd0f823fe66bb9b1"
+    },
+    {
+      "id": "algebra-325",
+      "sha256": "ec2a219a7973fe5c637f0f9833d72a6c89d9667d3953df99ae8a9e598f297326"
+    },
+    {
+      "id": "algebra-327",
+      "sha256": "4468d5a8c779ce353403ac06fec0d11acf0fec67bdb08f99b21d0098d954cb60"
+    },
+    {
+      "id": "algebra-332",
+      "sha256": "b31d01cd4527908b17f9bf9659658e442232dde5045ad08c1cd269888cac68e2"
+    },
+    {
+      "id": "algebra-342",
+      "sha256": "add99367aac80aa6481aee079b674f58099f170451b577d8c454e3bfda9a63ee"
+    },
+    {
+      "id": "algebra-357",
+      "sha256": "ae7c319f7b60d5097c39df0ad8b0115234889bb159f6bad557890ace2c7cff59"
+    },
+    {
+      "id": "algebra-361",
+      "sha256": "ad857a8064b5b7b29df63c6e26c7c4c512f6e762f2db5027af1bf8321a0eaff6"
+    },
+    {
+      "id": "algebra-368",
+      "sha256": "cb9095909648d5ed61bcb87bcc4d1e271050f87a01d1f7271fbd6d0d94169fd1"
+    },
+    {
+      "id": "algebra-372",
+      "sha256": "f0e774d92a08b6772e8a7e5490affbabf6b95bf21b97591b8abce65a95ee3e60"
+    },
+    {
+      "id": "algebra-382",
+      "sha256": "15763a1eacf06800dcfde6120c34e6251efad5f4e987f8c6a07fcbfd3b856bc3"
+    },
+    {
+      "id": "algebra-385",
+      "sha256": "dae37cf10375a617b027120a35649e2e3828084551a39d9809cd651a6b35cb1b"
+    },
+    {
+      "id": "algebra-415",
+      "sha256": "3dda437392c5df7196257fcf2c9e69b80e755073b15e7ac7c3ab10a96ab83c98"
+    },
+    {
+      "id": "algebra-420",
+      "sha256": "c37183b80edef59bd1066eed14f9b5e28d0ae07b906f3bab55210664a7ae8c67"
+    },
+    {
+      "id": "algebra-422",
+      "sha256": "976186e1bea0959f1250bc8360719cd630bb73234e6e615b13389b12814318e4"
+    },
+    {
+      "id": "algebra-423",
+      "sha256": "aeac8a4c5de5e61b1cb91f435d930a2da3e012f9bf3cee36377bb5ff1ed58d6a"
+    },
+    {
+      "id": "algebra-427",
+      "sha256": "8f2d947ca221e89398ea231325876b2ba268811e49a4c560877b1486d7202076"
+    },
+    {
+      "id": "algebra-432",
+      "sha256": "e38536686079c89f4fa38ad33cf7fb424e6654ff7df82bbf465b262b8bd8f10c"
+    },
+    {
+      "id": "algebra-436",
+      "sha256": "b123b76d47d88764363d2ed63518bdd2403435331139a053b374331b60219308"
+    },
+    {
+      "id": "algebra-437",
+      "sha256": "faef8dda8f21ae42fdb293db0313adc5df4ba8d98f4897b79e12a0be3fcf3969"
+    },
+    {
+      "id": "algebra-442",
+      "sha256": "955c19ccdfef1606621f15b1f531bbb64eb8019b13eb52c4dd094b06e2314913"
+    },
+    {
+      "id": "algebra-454",
+      "sha256": "617634f678fd5c29508928e5a289ea006ac307d179998da275800c73d63bfa4a"
+    },
+    {
+      "id": "algebra-469",
+      "sha256": "13acb7c4de75aca1809f0ea928510eba6e9f7e12314b6f5b3153a7834794a90f"
+    },
+    {
+      "id": "algebra-475",
+      "sha256": "365c02a059d2c7fdebe60ecd1a94b7ce8c1898afc993b403149ab29691ecacb2"
+    },
+    {
+      "id": "algebra-476",
+      "sha256": "3c1900e8489ac5a7c60303ad71ffef7d3bb33cab96669c4dc1951d72e59d0178"
+    },
+    {
+      "id": "algebra-478",
+      "sha256": "7fc4e0e507d38868984c621bb2a0bdb1e811893468e146d1b799d0443851467b"
+    },
+    {
+      "id": "algebra-486",
+      "sha256": "e91d9eadc716f6768a8cfa64496dcd09ea6c18fc8350fec86114c12fa98d90ac"
+    },
+    {
+      "id": "algebra-488",
+      "sha256": "90b38e52f23a3d29bbef45ee20ff7dfc498c4c40ab57b889429c187e33c5e7fa"
+    },
+    {
+      "id": "algebra-494",
+      "sha256": "bdb8882cfc62733bb5269ad8a9b3843578083827fa2b92141706a1d7783cffa2"
+    },
+    {
+      "id": "algebra-512",
+      "sha256": "8805fa6e09377f54dcb93cff46225d1f7242bfccf7b283465084010f6bb76fb7"
+    },
+    {
+      "id": "algebra-513",
+      "sha256": "af4651d83b4d44a8625ce5d24811d86097be2b2052d3ea4567a763f6a9cd7db9"
+    },
+    {
+      "id": "algebra-519",
+      "sha256": "d8d8d8d8bb76f0daba0da7dadbd120c78967036bca26ee7e0554bbe0219e31e1"
+    },
+    {
+      "id": "algebra-522",
+      "sha256": "57876d4c2fc449829f00e516ffe1bf9a770887da91b97633086e10999eb9f747"
+    },
+    {
+      "id": "algebra-525",
+      "sha256": "be8b10940c429ff564b736417d10e5444b1310962d2581d5f46a88e6599c6b42"
+    },
+    {
+      "id": "algebra-527",
+      "sha256": "b9ebfb17a2685aa1e30193eab66e3620b6ead1a4a44781bafb3878b91b111298"
+    },
+    {
+      "id": "algebra-528",
+      "sha256": "3075e2b2664eb7572194aa8bc1bb63a18aed288bae545f7a028a2a77c07bf408"
+    },
+    {
+      "id": "algebra-531",
+      "sha256": "77284f47ae89b48af5bbc3731cabeca641d7732b23d60f85787a017ba4059dec"
+    },
+    {
+      "id": "algebra-566",
+      "sha256": "49741100c4a5235ae357b313d6a5c21573511d2c6e4198e8f537d80312683c4b"
+    },
+    {
+      "id": "algebra-567",
+      "sha256": "2eeb291a1abd35c4ac344d1f19075863eea182cf7d8f1e519903865f8135a933"
+    },
+    {
+      "id": "algebra-598",
+      "sha256": "e1e920b2cac5043794670d5ee19e9ea442de7085155bcd95d9f19693c388a273"
+    },
+    {
+      "id": "algebra-599",
+      "sha256": "48fe7f9ea321dc7e02902f3b79a8110fa8089464bb5e489976ac3cd115f2b404"
+    },
+    {
+      "id": "algebra-601",
+      "sha256": "0c0cf9f519c7ee2db3b430e867596c41a9d81b214314c3dec6b3b97376432025"
+    },
+    {
+      "id": "algebra-603",
+      "sha256": "93184e35baedb012e669483e8fd977a311b681202da870d9d4c76c1a35be5837"
+    },
+    {
+      "id": "algebra-605",
+      "sha256": "621e31aa7e081b984975c64a124d87a6d5e321d951343cad924e9539b65a94b8"
+    },
+    {
+      "id": "algebra-610",
+      "sha256": "6180303f990c35915a6afae1044a4c7d0e6f9a1df137fc324f5bf0549b737631"
+    },
+    {
+      "id": "algebra-611",
+      "sha256": "f2dbfcaa7621f4f4500719bc483f5b61f361b5ddef7b4c410ab394451e3974ed"
+    },
+    {
+      "id": "algebra-620",
+      "sha256": "59652a7173e4d58972e086d117335a66b449fe7e307f4b11c0152e6989e27080"
+    },
+    {
+      "id": "algebra-623",
+      "sha256": "187d9389b2caaeca5038863120e45a9d37136e3a4451391aeeba7196ca95448e"
+    },
+    {
+      "id": "algebra-645",
+      "sha256": "7982e81aee8e78f25872970664740d5042a24942ed235e3dd2f19a6059776019"
+    },
+    {
+      "id": "algebra-648",
+      "sha256": "58d1e360142e45e5c49745c00bcf50598c81e086d927bf4aa8676902be100a5f"
+    },
+    {
+      "id": "algebra-654",
+      "sha256": "48c156ac0568b33f8bb999a0e97c4b8991069482dfa0b8b62fa61f49fe3cf3d5"
+    },
+    {
+      "id": "algebra-679",
+      "sha256": "f455f22278472644547f66182d3bc20683693cca209763b548da5ae00d95bcdc"
+    },
+    {
+      "id": "algebra-682",
+      "sha256": "859e42c14cdf132c07005e03b574ba73b46605dd36fba1bbe6db8a8a11b16457"
+    },
+    {
+      "id": "algebra-683",
+      "sha256": "676dbf723dad84815ad561b240b91cd31bc0b25724d0611c1aac974084f2f711"
+    },
+    {
+      "id": "algebra-695",
+      "sha256": "54ccdf83199a21dc146f7ab7770581156395621c9c9d92aa32dbfa84c9fa8c9e"
+    },
+    {
+      "id": "algebra-701",
+      "sha256": "f5a821d8a016e9d1929760c7a315c4840efea5a5c620beb4dc5a68087ad7b1a1"
+    },
+    {
+      "id": "algebra-711",
+      "sha256": "6fe97dc32fd46c12b101691815b122dd71db560d2827aed6e5dc5f36a7df384a"
+    },
+    {
+      "id": "algebra-731",
+      "sha256": "8e69b5d60af1a488a2c9571d80d87d5fd3cc5d03963645de47fe06e539607427"
+    },
+    {
+      "id": "algebra-734",
+      "sha256": "df272d6e5ecc1ffb7dd9a96b876829c8ba4b07a1c9f0db7e4f8a618fd71726cd"
+    },
+    {
+      "id": "algebra-736",
+      "sha256": "9b7d0221e1d4a17c480712a4d36e294ecacd9d14a7d6c4c4a41a13ce914bb3a4"
+    },
+    {
+      "id": "algebra-748",
+      "sha256": "005c83d2ba6d0a4710dfb359c4ef59b147f76ea0ee66aa86a921215c93226d43"
+    },
+    {
+      "id": "algebra-766",
+      "sha256": "4ce0ff4b829eeead92841412dd35f1858c5fd3ac5d06dd26b47d271d1af90245"
+    },
+    {
+      "id": "algebra-768",
+      "sha256": "625ddb1b7c5063d4175ce9cae66dea25211ea977d3267b53bd0c5f093af4f48b"
+    },
+    {
+      "id": "algebra-786",
+      "sha256": "00419b5fedfc9e668241e3b7cc6bc92a11faf94566e77bc17b6ab19398fc4915"
+    },
+    {
+      "id": "algebra-793",
+      "sha256": "557bbde213de71647ad645f884ceea3c9c307311677c399da854a4a74f70cdf3"
+    },
+    {
+      "id": "algebra-811",
+      "sha256": "b226007005592d244afa88e13919af622f33b917a17c34f2e126e235e27594c1"
+    },
+    {
+      "id": "algebra-815",
+      "sha256": "1c727c88d95ff5588bc30f5746f1130c27c7642d6ab14e0f85cae102d8c1cc54"
+    },
+    {
+      "id": "algebra-824",
+      "sha256": "131c17dee00840d0abd7fecfa064dc0ad8dc214d0602d96a3f00fa30947b014e"
+    },
+    {
+      "id": "algebra-835",
+      "sha256": "44d18ca5ca71598f31c3ac01814d5802b1da75634a8438c3bf47335a6d18ee31"
+    },
+    {
+      "id": "algebra-838",
+      "sha256": "88839410ef5a499111cdf836589d9078c1bf134f00046caa15e15bf3c4458769"
+    },
+    {
+      "id": "algebra-848",
+      "sha256": "e0220761140d9dcf8b8fb056797fd37b3d8c8c35f8a52f4f51bf2ec5526c80fd"
+    },
+    {
+      "id": "algebra-861",
+      "sha256": "a131d8f9f0991a1d77b0ede1c7ca3f156e53d1697eb58c0443e4f4448b1513bc"
+    },
+    {
+      "id": "algebra-873",
+      "sha256": "ac11ef8de9f8f2b25897a95993f5736683d120687345432fb0f78082118c0456"
+    },
+    {
+      "id": "algebra-881",
+      "sha256": "5fd1c1d90c2230ac789dc52b714c91c629b595d9d8b71d54fa4542cb38a8ff6f"
+    },
+    {
+      "id": "algebra-888",
+      "sha256": "38bab8d3ef0a4ea7c1f0997f41636da1e9705341a51cdbea30d27b023f43e32a"
+    },
+    {
+      "id": "algebra-907",
+      "sha256": "eb1c6756eb5e99bba6494a6ada6ae9261533e3ef70f1ee23261ece91c265cf24"
+    },
+    {
+      "id": "algebra-913",
+      "sha256": "fddb6581a4cfa572e7d9ccebfc827c1c8e1e5c7b2da7320bf0d95dfa28976488"
+    },
+    {
+      "id": "algebra-934",
+      "sha256": "1cc5fb76690c107197d01040eeb77133169307f6a5ad7c4f4654ef1f1a4ca104"
+    },
+    {
+      "id": "algebra-954",
+      "sha256": "ad94e776b98e3f008cb572f26aaf849b1eda1c606a06d043c4da12a4514e7d1a"
+    },
+    {
+      "id": "algebra-960",
+      "sha256": "24bd5180fbb9f42df48ae69731ab1a421e79444d9b25711d500ac0410550f64a"
+    },
+    {
+      "id": "algebra-964",
+      "sha256": "ec76cf19819ecd09d197c450e4cb32cc92609e4323301152ab6d9255ceb3cd58"
+    },
+    {
+      "id": "algebra-973",
+      "sha256": "f0218d1b81332f7530fdc7b0b262cba3b1fe935c7d6c0aecba6bb4b07f165fd2"
+    },
+    {
+      "id": "algebra-981",
+      "sha256": "6306caf027349d145c1798cffd732472e4bf28137d7ec01f3f46a680d94a74df"
+    },
+    {
+      "id": "algebra-987",
+      "sha256": "94f22607ed392bf675ffe75cbfe9cde910810b8ac54aeca13a76aec1816a1022"
+    },
+    {
+      "id": "algebra-996",
+      "sha256": "d660a34ed3195b643a07a4dfbc46605e8f1b4b9b7d604b32b1ed459ce5a770c7"
+    },
+    {
+      "id": "algebra-1006",
+      "sha256": "ec6295aad89077138cf157ed6b957b769c40a80142cc87bbe12a2f6eeb0036ba"
+    },
+    {
+      "id": "algebra-1008",
+      "sha256": "09f62299da7ce2f8752aa44cd8ded117f0b0fd8729e4b96148d7d0a47cf5239c"
+    },
+    {
+      "id": "algebra-1012",
+      "sha256": "ee4e2d08a2015fd02667872e24c109682b9228e52d80a55c7471a08c4df92e8e"
+    },
+    {
+      "id": "algebra-1017",
+      "sha256": "13d12422d7b908fc47c4a900349249191a0dd65a862334e3562df90743b8f306"
+    },
+    {
+      "id": "algebra-1018",
+      "sha256": "edd8f7f04c3805a2fa06a2b491a45ec33585bf98f71aac6c39ece70d24ae36d7"
+    },
+    {
+      "id": "algebra-1020",
+      "sha256": "64a4616bcbce673c55799862d6294f03f2221384a346576f058af250b33e9baf"
+    },
+    {
+      "id": "algebra-1026",
+      "sha256": "a0ac09db8aa894b389ca6aadcbdb94540ca69dc7dec49e568457b4344af5d4f6"
+    },
+    {
+      "id": "algebra-1027",
+      "sha256": "39a831b63aacf5432576d4240179bead8f8a8c11e957b35aa3ac07b31032aa54"
+    },
+    {
+      "id": "algebra-1042",
+      "sha256": "9f35475e1291bcbb00f2e4b1b3c3ae9bae2b75e9317b34fe2ff64d1952527473"
+    },
+    {
+      "id": "algebra-1057",
+      "sha256": "f2eb9539e40239f5eba4dff911ab3e9ed7a85e6438a81d91f3d85ac8efbeaf10"
+    },
+    {
+      "id": "algebra-1059",
+      "sha256": "33577262a906564b81a9bdf53c739405af4155dd55ba0faa4d4d86e3647c0e20"
+    },
+    {
+      "id": "algebra-1065",
+      "sha256": "32d8cfc1f4d09d67ac96e96eff7c63bb323d6b18d17645f2d172206715b47c0e"
+    },
+    {
+      "id": "algebra-1084",
+      "sha256": "bf7891a5b3ee35f6c73254b7bd84f488b8521491ada814c61f5978ee83cbd92c"
+    },
+    {
+      "id": "algebra-1085",
+      "sha256": "cc2a5dfc23e65cf198a12f34ac97888c203621726abb3cb0da9f788ffc608191"
+    },
+    {
+      "id": "algebra-1091",
+      "sha256": "f743ad324af1f647465442fa0f7601767ae0db9a97ee147f19754a23e3e21c1a"
+    },
+    {
+      "id": "algebra-1096",
+      "sha256": "e228496def4075513a8adf324d5429649c5f3c29445cd19a168a46fc2d0057de"
+    },
+    {
+      "id": "algebra-1105",
+      "sha256": "6dfacc4ed05ea57b69c393572fa39a370ecf953b83d9fe492695f69a98f36c64"
+    },
+    {
+      "id": "algebra-1119",
+      "sha256": "b03f482d8bda328b6319ac771a1d4566825ca341f92d6c5cfb1cf5d50630539c"
+    },
+    {
+      "id": "algebra-1140",
+      "sha256": "e32775219293831242cc04504c534f38ec61011d9da3256d15a79cc94781a76a"
+    },
+    {
+      "id": "algebra-1148",
+      "sha256": "f3dd48c39633689b7189cda081279eb89dd0547cac5afd6a54c4ce95b8e7c270"
+    },
+    {
+      "id": "algebra-1157",
+      "sha256": "bf09ff4fddf5b0d242c8cf87659d4d5f9101f9e8902526557b6b90707a29f208"
+    },
+    {
+      "id": "algebra-1163",
+      "sha256": "37fb9b675f9d1d32567fa4eb4308860eb363bbc911e5be67cf1a7f2e072ab434"
+    },
+    {
+      "id": "algebra-1166",
+      "sha256": "412259217e38360917d916f01fdd228296f57bb45f8a4c1c72afff391f371db3"
+    },
+    {
+      "id": "algebra-1174",
+      "sha256": "0fab730abe962d18bb2f350c2e8354c05e0b90313545f6b2b25dfb9a74ab25ce"
+    },
+    {
+      "id": "algebra-1176",
+      "sha256": "1d595cfe5037de1569110444ad5b5ea62a05db571e7b91e27ca2dd345e25f8b5"
+    },
+    {
+      "id": "algebra-1177",
+      "sha256": "d195951b4c1cd09f8e2aec5792b603a0dbd8782413617c318b1705d825ffc65d"
+    },
+    {
+      "id": "algebra-1180",
+      "sha256": "c0d4e44be7ea5554d532b762e20d4cb9bcd653504e43c129256916d5e46dfda8"
+    },
+    {
+      "id": "algebra-1184",
+      "sha256": "446ca386c9c1039ca9ea8d49a7224bb31cc549d8b12e44fbec0b9f53617d8823"
+    },
+    {
+      "id": "counting_and_probability-3",
+      "sha256": "8f7bb7a448edb368486b68dc515c50eff70e2aacbaed3fd8ce66fc9a066b05dc"
+    },
+    {
+      "id": "counting_and_probability-76",
+      "sha256": "009cce34ede6e1dd854db90dd0723beec56bd434a8ae54c8e7aec42304ab89a8"
+    },
+    {
+      "id": "counting_and_probability-95",
+      "sha256": "94d10ea03cb00c55a4f8e41d6e2b6aa2f7152cd1b96fe1b4eaa65f227e0d32bc"
+    },
+    {
+      "id": "counting_and_probability-100",
+      "sha256": "630251d2aa82c47786643d94b1f02486616de7dcb560c5357daf364b2dd49dc1"
+    },
+    {
+      "id": "counting_and_probability-102",
+      "sha256": "0ed56c123b4d4dda26ecff827262f4bb4143488f7ec963951eba93ee245c2705"
+    },
+    {
+      "id": "counting_and_probability-105",
+      "sha256": "33cd2c85c1fd94badf72e67155600faafd7936c1284dcb35ab90742e952d2de7"
+    },
+    {
+      "id": "counting_and_probability-116",
+      "sha256": "cfba715ef2ea5b2e05dc68df16813bf834a3892c3838fdc807419f047e5bcf1d"
+    },
+    {
+      "id": "counting_and_probability-124",
+      "sha256": "490f4fe6fbf7e14f6cc0c9455c8011eeb9ee633c6569931d8e9e9f8dccaf3b89"
+    },
+    {
+      "id": "counting_and_probability-130",
+      "sha256": "1d2b4444b6eb47e14045f9edf631a990cd2d5ce1550104f7f1429107d23d9fb0"
+    },
+    {
+      "id": "counting_and_probability-169",
+      "sha256": "9459fb8b5ecaed873c680c97b68e76bfbbcb37ae7b3a9453754c6f58a7e261b7"
+    },
+    {
+      "id": "counting_and_probability-170",
+      "sha256": "d2d8a572752870a9a12ff02a5d2e1f51991633e6343fa711b6635017f9c12556"
+    },
+    {
+      "id": "counting_and_probability-198",
+      "sha256": "9dda848a89b5fd978cb89a984ea26488ee2f03b6a2b49f4f1f36867761c3f08b"
+    },
+    {
+      "id": "counting_and_probability-217",
+      "sha256": "90ca3d1c8d3fe2a1a22d96de2898c50c53fa66a9ac07dae8e07d660096a22ac7"
+    },
+    {
+      "id": "counting_and_probability-218",
+      "sha256": "066a1185cc1e23787cdc64dccc7b22455804050d59edb0de61e655c80412550c"
+    },
+    {
+      "id": "counting_and_probability-221",
+      "sha256": "7e7346c3ea163882fb4bd8ee5b063c67829c67ebac8ba774305fb7296ee477d2"
+    },
+    {
+      "id": "counting_and_probability-222",
+      "sha256": "e478d661e24a0d9e4ca8276a4287eec17cba60f71e0d3dbc67260a38c634b50f"
+    },
+    {
+      "id": "counting_and_probability-225",
+      "sha256": "0982bba5225eaa283fca583b8efdf79264ccbf031f3615c3dec5e8c838fd7ae1"
+    },
+    {
+      "id": "counting_and_probability-226",
+      "sha256": "90deed5f8212ee7705dcb62ab9e713f122d2f91bd92c42b27a9329ef08a326e9"
+    },
+    {
+      "id": "counting_and_probability-228",
+      "sha256": "41e0ec3b2eea7426838dd03a47fbd1d7ac3eadfe334ef834800bb55eba6a9907"
+    },
+    {
+      "id": "counting_and_probability-282",
+      "sha256": "06620afe13233fa580e5ff21fe338635b520a7321fa818fb2986e25f0956c899"
+    },
+    {
+      "id": "counting_and_probability-288",
+      "sha256": "6912aff842429cae66eaa42f6d627d80545dc28ce5578e8d72ed8feeec8b28a4"
+    },
+    {
+      "id": "counting_and_probability-290",
+      "sha256": "f5f52397f2a45388803efef003ba62ada2f3a875b761d285c4c324f4d24bdb6b"
+    },
+    {
+      "id": "counting_and_probability-308",
+      "sha256": "6f5f8114dde8c7b8ad4b796b4b39aece67bfcebdb1e8295db6d7acca3a3a8d05"
+    },
+    {
+      "id": "counting_and_probability-312",
+      "sha256": "1c41cdf3e24dd76f9a129d12710102e7c23a3c61a39690fb5e0e0880568deb9e"
+    },
+    {
+      "id": "counting_and_probability-315",
+      "sha256": "fd8912416f2b83bac8058568388d793acccfaf3e89bedc6e2b1b16b9c0989843"
+    },
+    {
+      "id": "counting_and_probability-332",
+      "sha256": "9f681b3b6c2c4af0ea9a72ec4f475a67061af9755615e88c15fafb7532987b22"
+    },
+    {
+      "id": "counting_and_probability-339",
+      "sha256": "8a7dd0027cd41be03b1d702eef18906d5d97b8bc7ca36d85f771e99e9726ce58"
+    },
+    {
+      "id": "counting_and_probability-343",
+      "sha256": "0de2250461ed74362a2e46a121ed245c4f1badcc387892946c7f416b79ca4098"
+    },
+    {
+      "id": "counting_and_probability-356",
+      "sha256": "ddcbeed593fe1b69cffa9c08cee50224e593ac8ad682a495f083aa326abc5a0d"
+    },
+    {
+      "id": "counting_and_probability-393",
+      "sha256": "b53d18621fe7178f151d7269f2cbc562c62d1a1423c65fd950a8fd5269e3a0f8"
+    },
+    {
+      "id": "counting_and_probability-394",
+      "sha256": "cfbd4812bcc9746a5998c9de29b3e0281b677d199579d86ff2292db0ba09b20f"
+    },
+    {
+      "id": "counting_and_probability-403",
+      "sha256": "eb3ecb14922342647c11955bea78ba74e028910a44390fe264d78f8d6445f4f8"
+    },
+    {
+      "id": "counting_and_probability-405",
+      "sha256": "6af5c7d24934d6100fdd5cd9776975e414216729a50d1194f6bd14e9cd382c61"
+    },
+    {
+      "id": "counting_and_probability-407",
+      "sha256": "99228b87b144c1c914a5057801d18eebac3bd7b5b6b54d7c593b957d09503e5c"
+    },
+    {
+      "id": "counting_and_probability-412",
+      "sha256": "9ef40e8fdc86a9781ef4f962a828d5b3020a01099956bf12e045b3d7a8cbce64"
+    },
+    {
+      "id": "counting_and_probability-424",
+      "sha256": "2510d08069c0f19b04b997c4720eeb70aca42d84a1caf1c22c2bd9386541de0b"
+    },
+    {
+      "id": "counting_and_probability-463",
+      "sha256": "bff4fc17a4f1b2a82726972eba7bdb099341d96cb1c7eaa82774861771663756"
+    },
+    {
+      "id": "counting_and_probability-472",
+      "sha256": "8f27c0040b45882aa1bf8d2249370339a5ced84e2056740deb9b6f0c395320d4"
+    },
+    {
+      "id": "geometry-3",
+      "sha256": "11f845369c1a757dce8198c8d8a4626c59762e47da23426f99371ee9b13f11fd"
+    },
+    {
+      "id": "geometry-9",
+      "sha256": "319c763e7c4e7449442cced96baf8bb142027d54bc2ffaa3018881ab5953084c"
+    },
+    {
+      "id": "geometry-12",
+      "sha256": "ff5847710f9d6096ffd95729a583d02eee11c753ba5863134cf5cd02c01265f1"
+    },
+    {
+      "id": "geometry-14",
+      "sha256": "5c0519ff133d2f93ee74cf5adec0ca0849562556f1c7d86849c917630c3fefec"
+    },
+    {
+      "id": "geometry-17",
+      "sha256": "04177131091cd1eb5ed9d5bcfae8a404eee2b762da8da7a7c602ea2a54bb96a2"
+    },
+    {
+      "id": "geometry-45",
+      "sha256": "11d68f5bb2a3cfbf750f10c27a644e2ec841223d35753ccce41d0c0cf530c377"
+    },
+    {
+      "id": "geometry-71",
+      "sha256": "0b2c2f454528c9c1743c10e0b622c5ee326b0d19126f70d560dab212c5e4f81e"
+    },
+    {
+      "id": "geometry-80",
+      "sha256": "dbc800ba183a257a26e5b1ebff4580bf9ef1b893b12612c4624c39614f714dc2"
+    },
+    {
+      "id": "geometry-88",
+      "sha256": "f72e67ad478aad08b864c1847e977da591cd2fc46253bbad947cc5bef9015c59"
+    },
+    {
+      "id": "geometry-107",
+      "sha256": "10c3a6fac1e3f59d666bc5f6826855b5e439108dfbb220c15075e9a89bc52e2c"
+    },
+    {
+      "id": "geometry-113",
+      "sha256": "bfdbf1b1bf26fb4c5364fe33318113ee37733fc7b811d84a92ef711873f89543"
+    },
+    {
+      "id": "geometry-116",
+      "sha256": "c35129cfc95c8e05f8b0152371d854cab1105602b12b6228c08c414afdc6b1e6"
+    },
+    {
+      "id": "geometry-135",
+      "sha256": "5c44445c0f7ff6a558bf27e8606c60baeb30f49fa1f2b76e66ec29be04b737c1"
+    },
+    {
+      "id": "geometry-162",
+      "sha256": "dcf56498a1e1a876eb4f7424e7ad7c02d483a496f0326e62fd2fe6271604dd93"
+    },
+    {
+      "id": "geometry-169",
+      "sha256": "6f7641da3da35f8fb2cc2da57fef35ddaf0a58a7dc0a0abae3fa4d3dc6458546"
+    },
+    {
+      "id": "geometry-174",
+      "sha256": "1c3d588d5fcf5a369b14268bc8a98e920ca6217ccba06823b9e34f015da84e73"
+    },
+    {
+      "id": "geometry-190",
+      "sha256": "737bea52a86bd6293a1be3a812611033cd36c2b9a97e709b680ffaeb123eab90"
+    },
+    {
+      "id": "geometry-200",
+      "sha256": "d6d6e6c4ee694518225ac21caeff43d4e8b7c76009028552070652cc79276bfc"
+    },
+    {
+      "id": "geometry-215",
+      "sha256": "d419666af7047e1d9c6a3ea63c3dcb1b60efd46366e247d82f785fc209092965"
+    },
+    {
+      "id": "geometry-217",
+      "sha256": "4ea2d71a81c5301c26876aa09f7684b707e1d3748518889abcb1ef7ff2f293f8"
+    },
+    {
+      "id": "geometry-218",
+      "sha256": "c12ceb1d7a7d3bbfdac3fa0705344369b9aad0b59b7c1e05dd9d4a8debe4b56d"
+    },
+    {
+      "id": "geometry-223",
+      "sha256": "2cb97a56fea2a686893c962d9c2427b1ea2816a50afe71ccc491864330bf4a8a"
+    },
+    {
+      "id": "geometry-226",
+      "sha256": "e46be69269b96d6d7e59df8e880bb9941f46ccd3a1cf4d2152ce6fbe64c54ce6"
+    },
+    {
+      "id": "geometry-228",
+      "sha256": "2564495efd2a65ea8022adc8f88c4f8a317a484882d86241cc33332be6bc5e92"
+    },
+    {
+      "id": "geometry-230",
+      "sha256": "a65e9f74a157968d7710d9d69dc413d1d80b381df24cf4d2344ad269e53eb8d7"
+    },
+    {
+      "id": "geometry-237",
+      "sha256": "1db8e905874f7141eda9438581560880b95929dc9eef2f3b0130806c16b60f0d"
+    },
+    {
+      "id": "geometry-239",
+      "sha256": "70c66bc43bbc58f7754df4c260019c2a0a7033ed4aa7231215ac015e51d2ffee"
+    },
+    {
+      "id": "geometry-245",
+      "sha256": "dd58419ad53c530e951f117a9ff7fbfc6969531b1174a670777f42c9b19948c8"
+    },
+    {
+      "id": "geometry-276",
+      "sha256": "a914981300b07ac680bd365998118ada285a814b80dad57dcc63103d9c93ecd0"
+    },
+    {
+      "id": "geometry-284",
+      "sha256": "721d225f788462b46734ed981a6abe96bf3d590e2a1eeeb738f8539179256a41"
+    },
+    {
+      "id": "geometry-301",
+      "sha256": "30433646e681e11c4877b3bdcb29f6bd8ac6eed3750dbf1d2982838192a32c08"
+    },
+    {
+      "id": "geometry-321",
+      "sha256": "3702dfa75080f4132e04f224a011399463cd7bd9a015c6049df4cbf4337c2ec5"
+    },
+    {
+      "id": "geometry-337",
+      "sha256": "2f6f0caa88d9876f365db7a5596a50bb06ea4d3d6aeb22bff9c11e7ca5e3f127"
+    },
+    {
+      "id": "geometry-349",
+      "sha256": "1bf3675d59c059da18c887b40f77a5b5c0d184262a78fa290854078c3b44fa10"
+    },
+    {
+      "id": "geometry-369",
+      "sha256": "9952f5c038f775e8149f26052142e0dbb96958d7299c2f08af12c163fe25e16d"
+    },
+    {
+      "id": "geometry-370",
+      "sha256": "2511288d21e71e59e4ca3da7a3d1c14e0b6f7781e57edbcd5b2cf09a0489379b"
+    },
+    {
+      "id": "geometry-375",
+      "sha256": "76a0f48c25fd185bcb0d8681f4d5c57cbc6dab2b2cbf7fe00aaaff7e68372a31"
+    },
+    {
+      "id": "geometry-381",
+      "sha256": "ac3b1a15865b0a9d19989efa20246e0be818c114766dd1ce76dd20155f29f873"
+    },
+    {
+      "id": "geometry-386",
+      "sha256": "ef067abcee04b15774abf871e69357aa15c01dfb52b14cbb3092a78baf64357d"
+    },
+    {
+      "id": "geometry-400",
+      "sha256": "322cf0eed7d1012f8a99a020bda7612f32d4e6fa3d10851b3195f0d7009d912a"
+    },
+    {
+      "id": "geometry-451",
+      "sha256": "e29c17fc292102a2b84676fbb600385387250f93ed2c6e1f66c7fea874e9f15f"
+    },
+    {
+      "id": "geometry-456",
+      "sha256": "c3d2cfb7884f104d1a24bdc2e7785a5a1c48b77a2af08a4fb8df32e9940e4b5b"
+    },
+    {
+      "id": "geometry-463",
+      "sha256": "9b13d5e422d38508b1486535b69c5933f0228b8929b68cfe8b520fee5fadb4e3"
+    },
+    {
+      "id": "intermediate_algebra-2",
+      "sha256": "b2ee1bafdc359dc0c1e7e02aa6b36391e5044fb1c689ab6b5be796ccc92304cd"
+    },
+    {
+      "id": "intermediate_algebra-10",
+      "sha256": "943facd2b40b161de98a8d56a25f447fb30a1049d703b562027095741ee19ae1"
+    },
+    {
+      "id": "intermediate_algebra-13",
+      "sha256": "335e686ad560edf6d3822c34f8711c4fee30ab9fdf1811a64867f8bed0c8f0ae"
+    },
+    {
+      "id": "intermediate_algebra-50",
+      "sha256": "319af416ea453a4e1532b582941091e45b617a23e97bc1bd822b2a313d5e40dd"
+    },
+    {
+      "id": "intermediate_algebra-71",
+      "sha256": "7db5bc440a966f5ec5ded4a1f4d1592c4c899a93d1b66a5995576fe45ad748dd"
+    },
+    {
+      "id": "intermediate_algebra-117",
+      "sha256": "71ef68b3c11dddd3f489d8c773d320b212c065ebe75824db5c9e4b704c146f5e"
+    },
+    {
+      "id": "intermediate_algebra-118",
+      "sha256": "11e27a3b07e297eae52b5e90b1dac430a59b96fd88d90b76a917b5e0cae2841c"
+    },
+    {
+      "id": "intermediate_algebra-140",
+      "sha256": "77ff3a6f658d03ecb2ff6b1df396f890fc963b6c6e01aff816efec91cfdf3159"
+    },
+    {
+      "id": "intermediate_algebra-145",
+      "sha256": "0efc85ff8c5f8911259e04c3d4a31e93844d63588e9f8e9d576539ab0b1beff1"
+    },
+    {
+      "id": "intermediate_algebra-160",
+      "sha256": "bae0869841333678361dbeafe7215d42517d4ae155f64d839718c87e8ef89a17"
+    },
+    {
+      "id": "intermediate_algebra-182",
+      "sha256": "cd0279eb9cdfd27356401acc0d98b0c53f0f3c044fa0ac8d82792adf6ad4c443"
+    },
+    {
+      "id": "intermediate_algebra-189",
+      "sha256": "ab8d536ad44516fb619d6b911f14d99b988d4568b8d2f81a95e63680ed74fb20"
+    },
+    {
+      "id": "intermediate_algebra-201",
+      "sha256": "c6606337f0e5840cc82c510be106829274fa463fbe5e60e7479f63d1b75105ed"
+    },
+    {
+      "id": "intermediate_algebra-219",
+      "sha256": "6fd0b71b18209c9d224f6a9085f42788ff16abc257b3fa8752e86e8ced6dc139"
+    },
+    {
+      "id": "intermediate_algebra-238",
+      "sha256": "573f4707cfbe4dc43b6bbe691abc6b3c2b1f90b748283beb4b618a33fcd242d7"
+    },
+    {
+      "id": "intermediate_algebra-242",
+      "sha256": "e5887881a3fe0e46064cf9fcc6457a272a0c8002d354bb68a818f0f71f64f505"
+    },
+    {
+      "id": "intermediate_algebra-248",
+      "sha256": "f37bfca4a99611ce7fba304edae03e07570b157e55894900416416601baf759a"
+    },
+    {
+      "id": "intermediate_algebra-261",
+      "sha256": "5a472bd8bb776a989a7d71031e84b42a001ea53758f903691e61059139ec777d"
+    },
+    {
+      "id": "intermediate_algebra-299",
+      "sha256": "0d6cc7ada7cdbf371c53278d3f94e0e0b86f09aa7d03a39f4bedbc6dfc7e871e"
+    },
+    {
+      "id": "intermediate_algebra-328",
+      "sha256": "dfe423824d457d70a09a0e0c04ea3303788ba3b55eebf783358d30c7e363c054"
+    },
+    {
+      "id": "intermediate_algebra-329",
+      "sha256": "d4cf0b6f4b340d593c360e57b89e896bcbfbc31f532ecfff3233ec90433c9226"
+    },
+    {
+      "id": "intermediate_algebra-335",
+      "sha256": "7a7674eb99158b500d6003e915edfcf058582157df7e6fd312d9826ef97b60f5"
+    },
+    {
+      "id": "intermediate_algebra-351",
+      "sha256": "6aea9a1e79c230d138107ded02d6881879eae053f8733411a1d429ae3371d627"
+    },
+    {
+      "id": "intermediate_algebra-354",
+      "sha256": "b7786c8722a246b6b748d27c16ef817b4757a6b0581c931035a6794a759efee7"
+    },
+    {
+      "id": "intermediate_algebra-362",
+      "sha256": "ef1543e9f279b10de687c610870bbf77eb3eb568be25211807cd9bdf0771dfb7"
+    },
+    {
+      "id": "intermediate_algebra-370",
+      "sha256": "01bc644477bd7a1cc32c857e304e225493427dfb80428768c26955272ca7a251"
+    },
+    {
+      "id": "intermediate_algebra-392",
+      "sha256": "d67a7b5fd993e364639326124d96d4a2dc8513d779f0e3db583f2be1d34dfd7f"
+    },
+    {
+      "id": "intermediate_algebra-410",
+      "sha256": "a7a2f519351508181a5c20d38b5da252153fc2f9253b875952ffe2338c27ac92"
+    },
+    {
+      "id": "intermediate_algebra-413",
+      "sha256": "bc5fab49f217fbdc013c954e5ae997e64c0492c2ab0246465e470aa21019a97d"
+    },
+    {
+      "id": "intermediate_algebra-415",
+      "sha256": "899c57f958632026760c91d134e4c77ff4996187b272e6c62d7f56a8037debe5"
+    },
+    {
+      "id": "intermediate_algebra-443",
+      "sha256": "fd67a13f9b52863e78b226c1a8e2c15ee3d0731ebf85531335a2480451a0adaa"
+    },
+    {
+      "id": "intermediate_algebra-473",
+      "sha256": "2bee7e8f0ea2fb112bdf17397c3140cf7e27bf40206c360f891723905821f10c"
+    },
+    {
+      "id": "intermediate_algebra-479",
+      "sha256": "868e9cfd82fa76d960b05cb0456940c3024f9ed5f2379d6ba59a715537004dda"
+    },
+    {
+      "id": "intermediate_algebra-484",
+      "sha256": "d72c5230e9c4dceee9e1e7e8645f53fd8e8c37f38223df0b652c3a0ba836d08e"
+    },
+    {
+      "id": "intermediate_algebra-527",
+      "sha256": "bb955802746a2e247dbd84828dd1d4b7c79de433118cb63302d5211321b493d0"
+    },
+    {
+      "id": "intermediate_algebra-530",
+      "sha256": "b0ecc4329d6f888885a921279a2327327a4e307351e5879e81773320d765310a"
+    },
+    {
+      "id": "intermediate_algebra-542",
+      "sha256": "627e65636b2d6943b4d013727b0b0c7f001022ba05f8234b68f1b5382880e423"
+    },
+    {
+      "id": "intermediate_algebra-546",
+      "sha256": "ade382589e012b886a30da4de942f72d2663c4b44537d40aa6a3493be3fa7f81"
+    },
+    {
+      "id": "intermediate_algebra-555",
+      "sha256": "d3c1c710633cf42a2a3b36fa18bb0541dbbada25791b7180adbf19ac1824b6b1"
+    },
+    {
+      "id": "intermediate_algebra-565",
+      "sha256": "ba767a1c5361ed16e4fb9b43be8da09674a991bc8fcfce89b19e2e090fce4a15"
+    },
+    {
+      "id": "intermediate_algebra-566",
+      "sha256": "a777920af199f92b34abc557d08ce7840ad9525f16a89de8fb9eb86866b0034a"
+    },
+    {
+      "id": "intermediate_algebra-568",
+      "sha256": "2cfa43d9af129a4db7146b200b3c22271c6ce0f1f1227d0e8c9583d1d4e32503"
+    },
+    {
+      "id": "intermediate_algebra-580",
+      "sha256": "0ae93c85d0efeedc4c42dac6f767a742d3ed0cafd6715037f1fd4304946877b5"
+    },
+    {
+      "id": "intermediate_algebra-585",
+      "sha256": "6d67bf56728e49669f719a352227640ceefe0c0c94fc461e3f54d944383403d0"
+    },
+    {
+      "id": "intermediate_algebra-593",
+      "sha256": "010eb3ccd37a950f63e350762010e9d824c180a3d30393bf69c4995d04d1539d"
+    },
+    {
+      "id": "intermediate_algebra-633",
+      "sha256": "bdb7a356902e91f3f7a456473e0882320090006ff11e67d844327877470fddc5"
+    },
+    {
+      "id": "intermediate_algebra-636",
+      "sha256": "332d93f6ae1d8fdde0bdf8fa4dff184cdc2eeaa075060abab9a9b6fd221008ac"
+    },
+    {
+      "id": "intermediate_algebra-689",
+      "sha256": "235f66550cadeeb84ffc961f6dd2dff4f6c7fa762be0c6d10b61a315916a454a"
+    },
+    {
+      "id": "intermediate_algebra-691",
+      "sha256": "5b8c193eab00074e5d55c6e017221a5ef92927a6e652be2ccdd3f17d167d3e22"
+    },
+    {
+      "id": "intermediate_algebra-723",
+      "sha256": "e71128cd5b7ed2c0f3695436598c9be546a85e1d25878cbff0fa2cdaaa2b21a9"
+    },
+    {
+      "id": "intermediate_algebra-729",
+      "sha256": "f2bd9679f9dc4a7f61d78761e53de9f3f0044dc08ed70c349ca381a1b7893c55"
+    },
+    {
+      "id": "intermediate_algebra-732",
+      "sha256": "28ef8f2e3e6f42786079a73c786e715df412e4ee756408ce52f21f752c1dc814"
+    },
+    {
+      "id": "intermediate_algebra-753",
+      "sha256": "2871dfedbece10edb92891deff90c606361cbe2b3c5a2ea3806e69c1db14ffa9"
+    },
+    {
+      "id": "intermediate_algebra-766",
+      "sha256": "4b7714c366816e270b8b97939ba0e4edc92c369fc559ebfa609e40546e170e33"
+    },
+    {
+      "id": "intermediate_algebra-770",
+      "sha256": "72f2a62a999cfdb84b1ce9934d28f6f9736ec20fad27cd637f64ea5c38bb5c21"
+    },
+    {
+      "id": "intermediate_algebra-771",
+      "sha256": "23c0326b74c01f2863d368f6d4d586a2c4f8f177a0830247e88159b8e01c0b0f"
+    },
+    {
+      "id": "intermediate_algebra-773",
+      "sha256": "2d66a1f8fef207ea28b654ab10113e4ba10af05df159851996ccc376374df163"
+    },
+    {
+      "id": "intermediate_algebra-781",
+      "sha256": "354298384343249ef86b993af452bb8c95cfd28ae30fbe5131c2d23a13c1f514"
+    },
+    {
+      "id": "intermediate_algebra-792",
+      "sha256": "d4b9b666df82edc1db9cded171935d277a8baa5149df8bd1803efaa276c4138a"
+    },
+    {
+      "id": "intermediate_algebra-809",
+      "sha256": "ddfc3f244525a6c1ccd62c7e073e3639894a0793bac29fa855ceb53610ef722e"
+    },
+    {
+      "id": "intermediate_algebra-815",
+      "sha256": "cdb0f1516d0106c2d4b8fc0ee25bf6a01bb92008275c0292ed73178eb55e1ac4"
+    },
+    {
+      "id": "intermediate_algebra-847",
+      "sha256": "9f5bf8f72165e0f7e92d9221ada7edac0353e53efff3a4b618a12c95211f6bc4"
+    },
+    {
+      "id": "intermediate_algebra-850",
+      "sha256": "33d61dd36e22e012a331584ccf0deb92a242792c97f2465042c2400b3fd9491d"
+    },
+    {
+      "id": "intermediate_algebra-854",
+      "sha256": "b66aa70c965742a79e1dfb5a6443962e81530ccb936503b0c1c2d802a5d02bbf"
+    },
+    {
+      "id": "intermediate_algebra-863",
+      "sha256": "df72687adf3dd7f489a947bca0ee61ab6634287059c79488e64388960e2c65e6"
+    },
+    {
+      "id": "intermediate_algebra-868",
+      "sha256": "fcbba5a185ad85f25811b050672b36985c9d1bd3d8608f3e6daa150c1c0d2098"
+    },
+    {
+      "id": "intermediate_algebra-901",
+      "sha256": "698e35323b7d32ea5f52fa937e53852d484192d24b07f85b8a8de7996d820e11"
+    },
+    {
+      "id": "number_theory-4",
+      "sha256": "4ef25711f8987cb474d4eca7f301c3579ea8bd7e1db60f52d4c2ba90de02b0c6"
+    },
+    {
+      "id": "number_theory-8",
+      "sha256": "a1b172d01369479b292c05029d6e22ab4b6f28f541c96f39ed55e1bb4c5ccd9b"
+    },
+    {
+      "id": "number_theory-21",
+      "sha256": "91d4c97df47606b6814c7ee6b2cd57c8a8ca1bb8fc467f73ba67f245238d7774"
+    },
+    {
+      "id": "number_theory-50",
+      "sha256": "4fb3b363fedc46c7394c3572ef2e43a7430428c3efb4b123bea804904788e5cc"
+    },
+    {
+      "id": "number_theory-56",
+      "sha256": "0686617a97a8751980a73af8cdc87f2d29358cc18c59e298522494a912d32d28"
+    },
+    {
+      "id": "number_theory-69",
+      "sha256": "2f23a6bd1a2a477c14f73e7483735578b8e8dec96fd45384103c08131dd87f45"
+    },
+    {
+      "id": "number_theory-73",
+      "sha256": "c636d58c01f824ad5088e66f001708da1b2591ae53d7e8802524638efc845431"
+    },
+    {
+      "id": "number_theory-88",
+      "sha256": "79fa8d75f70e864fd334c462c1a86638438ed14b57b1dde9a3c42f0fdf71ca93"
+    },
+    {
+      "id": "number_theory-124",
+      "sha256": "5e91074ebc3487ccf1c16e5fb11a2bae6ca72c0d360a50886c1dddc839d163fc"
+    },
+    {
+      "id": "number_theory-132",
+      "sha256": "46f0294ae450c2ff8ca260eabb03eadc475ec092a858de5f70f60c80660b5176"
+    },
+    {
+      "id": "number_theory-134",
+      "sha256": "53495cf9e968c6ed835b4ed23ef9b46eccd63d702194c9ed793fcc911501fe09"
+    },
+    {
+      "id": "number_theory-136",
+      "sha256": "910a3083b30413a4269273788efc361c42b7d25b52736ced52b77a9260b64a0e"
+    },
+    {
+      "id": "number_theory-141",
+      "sha256": "d4f5e554607a966874869ab6a9ab09d446c1db98ec60be98a769a5dcfa83b3b3"
+    },
+    {
+      "id": "number_theory-147",
+      "sha256": "e5b4f505ce9c437da4c63f6ba82b05e31d32fe5d0e9679ee51e529002c93f489"
+    },
+    {
+      "id": "number_theory-153",
+      "sha256": "8b8983e810865af5304b173f0793135f08bc717af9f1903afb3b1de551d2f1c9"
+    },
+    {
+      "id": "number_theory-161",
+      "sha256": "a1369d97f9cf91e3126b06dc3836e6b6213630bc0a7ca832c27d6714dfe2a30e"
+    },
+    {
+      "id": "number_theory-167",
+      "sha256": "d466a1e848f2c04fc60fab8da01559739060773e99eb5425c77eefe48c409cf8"
+    },
+    {
+      "id": "number_theory-171",
+      "sha256": "69dfd27397b631f27517d1cefc0108c2274b69a3d03aed583a0cea3ce1a58875"
+    },
+    {
+      "id": "number_theory-185",
+      "sha256": "41c113d40f818c43d2c1673bd14ad2c8991951937594fdff17e6b9317cd7ea47"
+    },
+    {
+      "id": "number_theory-193",
+      "sha256": "dbd2c18378b9f49764d46ca96ccc6c9a32cd8e6757a49bc108159e4a6cf9694e"
+    },
+    {
+      "id": "number_theory-209",
+      "sha256": "dd42040bb9ce97140f5d37dd7e5a11cda476289af9974bccf88f60910ef9219b"
+    },
+    {
+      "id": "number_theory-220",
+      "sha256": "314c4a9f485e8e3090f458678e9dcb6af7d9d03b283140975c9ce0a70c3b9e70"
+    },
+    {
+      "id": "number_theory-221",
+      "sha256": "506ef38636944e8168da76bddb8b9e66c3904249433b07c047c924b4a9495c6e"
+    },
+    {
+      "id": "number_theory-231",
+      "sha256": "8f093b74f032a2363941a18d0be1d6288574601c173340efae77d3c06f386eab"
+    },
+    {
+      "id": "number_theory-237",
+      "sha256": "615341a1929811fd2d1182c883eb3aee69d49be2b9e1a142a922aa7d9df528a1"
+    },
+    {
+      "id": "number_theory-249",
+      "sha256": "f9367a0355baa8a6d40962ec84c8cee0744b4ae38b9e61af72e1d5e0f37b5167"
+    },
+    {
+      "id": "number_theory-250",
+      "sha256": "f74240baa433130b5c0edc1197fa2f9d3ad3fa34714f91b5c7d7d9168bfe1f92"
+    },
+    {
+      "id": "number_theory-255",
+      "sha256": "40d24984ca34c0fd3d8b0aa27a23c91cf65781755881f101f8a973ed18344ecd"
+    },
+    {
+      "id": "number_theory-257",
+      "sha256": "c72b489fa9b6d91644d8248cb6013c8be48686bfacd7254bb3239b12892cd219"
+    },
+    {
+      "id": "number_theory-269",
+      "sha256": "e92d863f57634e94670f952899180f14d0f7357e60dffeb8b85ec76bcd5cf22f"
+    },
+    {
+      "id": "number_theory-275",
+      "sha256": "a307743a509c6059a9851ad40a03907087320f4e464ccccb1052a7d60182f898"
+    },
+    {
+      "id": "number_theory-291",
+      "sha256": "00bcc4efaecd4b61610577eeab73c7978ee23491c6b43dea18fa4982e0cbbd9e"
+    },
+    {
+      "id": "number_theory-302",
+      "sha256": "81e001c9ee13667a0ec7c948bff0cbd9afdf9ee8bff383ab1bd1dabc16c3840a"
+    },
+    {
+      "id": "number_theory-307",
+      "sha256": "d26377a0400d436fa544c3299054e2d860100a5719c3e9eb0cbb9b12c176ec75"
+    },
+    {
+      "id": "number_theory-311",
+      "sha256": "31f045e3a458bda386b0b85b5300a470b566847c21160d8b2b50674a5c3104c4"
+    },
+    {
+      "id": "number_theory-312",
+      "sha256": "a047148cbb8123200e076c3aa7c9298c8141459b912bfc553bac518ce824d34d"
+    },
+    {
+      "id": "number_theory-314",
+      "sha256": "b415afdcfc88beb155725ff1e540382d102b4eec5b778581805c547dec4836af"
+    },
+    {
+      "id": "number_theory-330",
+      "sha256": "d2d7391242389e972661c2db22ffd9e1877a33a85b4b9a7c12740e9b729c2523"
+    },
+    {
+      "id": "number_theory-345",
+      "sha256": "48194f94147c286d1d515f86fec6371f8b78890eafe615c6809714a0b93ce476"
+    },
+    {
+      "id": "number_theory-348",
+      "sha256": "a8e7d5aa2cdc52ff8f43b7bafa76ad3ede9b7780284668bc0bad6546a583f445"
+    },
+    {
+      "id": "number_theory-353",
+      "sha256": "1e19da50f699be9eb6c650ae5eb7217d8467ef2949d023a02e73056d309a8e3f"
+    },
+    {
+      "id": "number_theory-355",
+      "sha256": "ed879048d6c4e8b69916fb593d70307822965ed680494c3b04b97e290b530b5c"
+    },
+    {
+      "id": "number_theory-372",
+      "sha256": "1f96daa0522dca7cfd57e813dcce88be0528b9d158fbd599343ce3f428d31706"
+    },
+    {
+      "id": "number_theory-379",
+      "sha256": "e680ca8419135fb8fa1707a19153e77003fa0958b0de248ebb7602a446b7f801"
+    },
+    {
+      "id": "number_theory-381",
+      "sha256": "72854a78777fa6696aa425073faeb6054902055d0d16cc75d65369d5df0b40bb"
+    },
+    {
+      "id": "number_theory-397",
+      "sha256": "2a0c6f3b8b09a99ff3b5ddd2162894285887e6a13e01aba5865e368f3ff56999"
+    },
+    {
+      "id": "number_theory-415",
+      "sha256": "4298414956de655b1901ccf8b6d477fddd2d0903226f6265f6c4e8c5c1c9b77b"
+    },
+    {
+      "id": "number_theory-421",
+      "sha256": "a3f87535024248412efdfd3135a10a09813609fb45724ec7f016ba1c531228f4"
+    },
+    {
+      "id": "number_theory-423",
+      "sha256": "522ec04427d531c0795b592ba368591991c31135517d0c888d07f73cdecac2cd"
+    },
+    {
+      "id": "number_theory-430",
+      "sha256": "59cf0be7f22afa5e50361448e6ac0594b7bf274931a7ed961b07fec48dbce32d"
+    },
+    {
+      "id": "number_theory-432",
+      "sha256": "42ced0366aabf1cbb930819f01d2f2ef14359d609e0da05939a42210d6e42f92"
+    },
+    {
+      "id": "number_theory-441",
+      "sha256": "0e18ce278550f31f4fe977680611d33e7970c8f58ef1eb7130961fc7bd1c8dc4"
+    },
+    {
+      "id": "number_theory-444",
+      "sha256": "993494c8828f59d7c35e43859bbb4852625d21bdec3c3ef531b8b030f9b70e05"
+    },
+    {
+      "id": "number_theory-462",
+      "sha256": "23eb6463e309d5582494e37e091b20823150fc6fa85d11662deba52b0684fc75"
+    },
+    {
+      "id": "number_theory-470",
+      "sha256": "e017fa589e890b1b88c0420c3677b8b511d70b608c7fa6ea2eca8daeaee7f3b1"
+    },
+    {
+      "id": "number_theory-471",
+      "sha256": "e50010622697c4df530c7f9bb2375438073596bb9bd4229564f0dd626cd21e32"
+    },
+    {
+      "id": "number_theory-473",
+      "sha256": "5097d17ccfa2fdb990e350e27acfb200b98e0dedc680d3bfb44f22182981d8a5"
+    },
+    {
+      "id": "number_theory-496",
+      "sha256": "04185f75575cd6dbb40f4d818802031df4bdf04956acb45c1352af5cd0715a20"
+    },
+    {
+      "id": "number_theory-497",
+      "sha256": "5886248640e87d3a39c7d7c1f5134faf7fc3ae56563e4786f2e9550208f1f5cb"
+    },
+    {
+      "id": "number_theory-502",
+      "sha256": "41a582609b72e9d79a29d588c9f1bddcd8da1de192570f1b6e76fc389baaf2c6"
+    },
+    {
+      "id": "number_theory-505",
+      "sha256": "9712f8f722a7b00cac4a66ff349777378da45e574c203c0969ee0c29d4b0f794"
+    },
+    {
+      "id": "number_theory-512",
+      "sha256": "d68b7b89cfc0f667d923fc47d73de0ce243a8a5b745bce58f8b61dcd0eaa8680"
+    },
+    {
+      "id": "number_theory-516",
+      "sha256": "777016fc8be7d713aff9d3cb3aacabb4f4bca4155a62cb245ef5fc22e9f04715"
+    },
+    {
+      "id": "number_theory-521",
+      "sha256": "17bbb8bd96e9313dae49d229ca51889176375f42b00cf5da34b0169e618b76e0"
+    },
+    {
+      "id": "number_theory-525",
+      "sha256": "1e1fbdead8cb0532d4c05290e93580a1026f3adec44e226950ff9134f2b8455b"
+    },
+    {
+      "id": "number_theory-533",
+      "sha256": "a9809648315ed0a48e4022a21d3ecf9b1bd8b2f7774e9e7607c1c7f362d103d1"
+    },
+    {
+      "id": "number_theory-536",
+      "sha256": "4afb1097129e2f55b5b0944c75905e5ecf9468ace9dd9d055080f36753655a0c"
+    },
+    {
+      "id": "prealgebra-0",
+      "sha256": "6fb31dcd2e4e89cf51cff6d9f70d45244518f08e466b80eb276315bf8b997657"
+    },
+    {
+      "id": "prealgebra-1",
+      "sha256": "e780cbed20ab0ff2944a17baa9e0f5e617759d3bc79e6f452a9f866ff9938aa1"
+    },
+    {
+      "id": "prealgebra-4",
+      "sha256": "9e48cfba5d0ea4d7024209c32ef5c3ad386ae7cb33b9004f0adc23f44dbdd8db"
+    },
+    {
+      "id": "prealgebra-35",
+      "sha256": "bf14efb8ff588ab75e2a8213d3f6d8785af947606d58a27d5366c7938dcb111b"
+    },
+    {
+      "id": "prealgebra-47",
+      "sha256": "80e01f46642fbb42a6f317b509cb2f02e6e84380fa49e548f3b3ed7862bd0024"
+    },
+    {
+      "id": "prealgebra-51",
+      "sha256": "82bbc372cd695fe27ce95d2cb482f3f6e648d9622cdc07b79bcd8e3c993c8c02"
+    },
+    {
+      "id": "prealgebra-74",
+      "sha256": "c20af84d093efccd7c399ba4755f17311764a72ba54f3fba99f7d0b0dae4a003"
+    },
+    {
+      "id": "prealgebra-81",
+      "sha256": "5516edd2b39670b4b23998287dc9580e77aff4cd6482d0a3f2ffe73ad8d057ca"
+    },
+    {
+      "id": "prealgebra-84",
+      "sha256": "b547e6ec11ac6538d6fc0d54783e530bcc9bb65c104d6ece8320b8b9e15e6bad"
+    },
+    {
+      "id": "prealgebra-97",
+      "sha256": "cd58cf596f11b338fa181d947fd1d23f4b65de403392b6d84a0f724fbbb15193"
+    },
+    {
+      "id": "prealgebra-111",
+      "sha256": "a2f31d6cf65874bed0aca07a11bcb40ebcf05c3f14d74e96cba21fe835746a7c"
+    },
+    {
+      "id": "prealgebra-113",
+      "sha256": "4ddaebdc396100c485815dc8adfe7a6479fb3ec57986243fdcb522ee98b1d333"
+    },
+    {
+      "id": "prealgebra-115",
+      "sha256": "e9db8a6c83d8d1e73adbaf47adc842dffa3c117701a1e8df704d724b7cd6a32e"
+    },
+    {
+      "id": "prealgebra-118",
+      "sha256": "0b8b5a2267b7ce5af446d5acea9bb493de6c1c0e0188e04a4f854a5f6699c119"
+    },
+    {
+      "id": "prealgebra-130",
+      "sha256": "1caf84af365cf9034287c0d540c89d28e75b64c43c27996e53a347785944bfaf"
+    },
+    {
+      "id": "prealgebra-137",
+      "sha256": "f9bd5bd077b8e25a736f7d6ed9d6673de0500084abd181ff0ce722c951f8f566"
+    },
+    {
+      "id": "prealgebra-144",
+      "sha256": "af0da7af8b293914b494a56811b251382b84ddd34974bcae465d3ff0e394a471"
+    },
+    {
+      "id": "prealgebra-145",
+      "sha256": "24ee954cc41a5d2e6ea020e395ed9ffe3a186d11bb9d876b35678bdab71a3f56"
+    },
+    {
+      "id": "prealgebra-148",
+      "sha256": "2b29ff647bd78368ad85266cafa92bda3f99a7081a86191130ac94edf945e6a9"
+    },
+    {
+      "id": "prealgebra-162",
+      "sha256": "a7b3c8d754020b72cdd3631e738366cb1e60cedae65391e1f09633d117080768"
+    },
+    {
+      "id": "prealgebra-165",
+      "sha256": "421bf19d091df1f0894fbc9130086f6327808a7e853ea2f8fd56d50141c0440e"
+    },
+    {
+      "id": "prealgebra-177",
+      "sha256": "07f3f228036fae1a63094c4ac1075990230ef4b626ed888e057fbc4ef7c28afb"
+    },
+    {
+      "id": "prealgebra-188",
+      "sha256": "365c33886b53e8bbeaaf2128a7aa84085d7704cc809dee28ea54b606f16a5e8c"
+    },
+    {
+      "id": "prealgebra-189",
+      "sha256": "779ec7059f4348d11975801c979fae63887180bed6464b61ad301db4e12547a9"
+    },
+    {
+      "id": "prealgebra-196",
+      "sha256": "0a03fd54ad925b60a4e47075871fc6539ed1a922ff99019eecbeb3bdbcbe9cdc"
+    },
+    {
+      "id": "prealgebra-211",
+      "sha256": "6a9e67e7268317b964944895734995b152519f3d1b090eac4498fd0b30021fb7"
+    },
+    {
+      "id": "prealgebra-220",
+      "sha256": "2a5792ce393065f6f71f6a2f87178a5453c60b674724496596bee33b580072eb"
+    },
+    {
+      "id": "prealgebra-228",
+      "sha256": "48060ea8f3886dfc82390e5e4031c126a86848e79ec46f38ea06ceb2f0766158"
+    },
+    {
+      "id": "prealgebra-232",
+      "sha256": "f08c39cfb73f5bca9d24ffef3d8a47165de5c21ae9f91830431741ce998be634"
+    },
+    {
+      "id": "prealgebra-243",
+      "sha256": "30a457ccd415657482bc6fdff9a0e3ba0725e498115860c303b46462823f5154"
+    },
+    {
+      "id": "prealgebra-253",
+      "sha256": "bac286ad12f8abeb6ef47a94739173602218c5c438c662b483cd339e8c07d891"
+    },
+    {
+      "id": "prealgebra-269",
+      "sha256": "960902afd5535c93c6105d136bac45c070b0495b7736534df925c3b9cf303ab4"
+    },
+    {
+      "id": "prealgebra-280",
+      "sha256": "3a8ea029e20a9d0b7ed2c1cecc3cb52f391a67feee2d3cc57b5f04a31f1444c3"
+    },
+    {
+      "id": "prealgebra-305",
+      "sha256": "485f03e3e7ff792835ae8accf245e7fc978d6f1661d510069972255d01c6a135"
+    },
+    {
+      "id": "prealgebra-308",
+      "sha256": "931b9790fca47dc9a2aac755c1aec66aece2e7a9487eb249a5b10fa5ee1ceff0"
+    },
+    {
+      "id": "prealgebra-309",
+      "sha256": "39bf24156d664be44091c728f98b61465a6d134dc5fb72237743de265cc0ac77"
+    },
+    {
+      "id": "prealgebra-320",
+      "sha256": "eae1be9f587264698f64e2fdec4dbf38a86bb92182c6a4115239bc44b838a72f"
+    },
+    {
+      "id": "prealgebra-322",
+      "sha256": "6905d2f51a9fb02745bc4fac1bc05319499727a876f3977f4aedecd24678e4f1"
+    },
+    {
+      "id": "prealgebra-325",
+      "sha256": "5d362c2b00518c2f4842738dd9dc3b56113a1822cbbe562e503e85cb4d98f7cc"
+    },
+    {
+      "id": "prealgebra-336",
+      "sha256": "5ed2ad076f385580b69fbded17c4961bc270a14319e3140e89bda0354362fff0"
+    },
+    {
+      "id": "prealgebra-337",
+      "sha256": "dae90046aa5776e1456685430f4b80bf84283e3f46924d313345771821ddde39"
+    },
+    {
+      "id": "prealgebra-339",
+      "sha256": "a2c112c345d92491ecbb9e128ddd0583f5c880b828a8e96756c67cc7d7fe722b"
+    },
+    {
+      "id": "prealgebra-341",
+      "sha256": "e225a40b8709f0c4e6a6be3f85a396ce8f263af906f15772a89c99050f0be0d2"
+    },
+    {
+      "id": "prealgebra-347",
+      "sha256": "9161a8344d8a921ed107a325d4c33de1b455c390500c406ddc798a0f13450f16"
+    },
+    {
+      "id": "prealgebra-349",
+      "sha256": "25413ff13cbbaead67d6fb62de5906702db45d4b590fad926ba1807282dea456"
+    },
+    {
+      "id": "prealgebra-350",
+      "sha256": "cd58d8818f497709400471ca601399adf8ba656b8ad041a1790457d2dbd547a7"
+    },
+    {
+      "id": "prealgebra-359",
+      "sha256": "bb370e84ad033eb12f6009ece582001cb8ce9f6e43562220087da6d13680f1df"
+    },
+    {
+      "id": "prealgebra-361",
+      "sha256": "8196ff1cf87a8e264b208b2821ecb43cd7d3427b6f8cc71fe647d786029ea965"
+    },
+    {
+      "id": "prealgebra-376",
+      "sha256": "38d6d30a3e74fe647f7ed5fc30c9899f4a7be1c82bbff6c71f685e1ce01c87c6"
+    },
+    {
+      "id": "prealgebra-383",
+      "sha256": "bbe317b4effb9b271793c7626c8cf36bd31f6c0222d58893d1f2a32942ec017f"
+    },
+    {
+      "id": "prealgebra-394",
+      "sha256": "ec460972616a3dfc8e82cad6f3ff1d09dec5b9f6df0f1d8b1deb828145c1806d"
+    },
+    {
+      "id": "prealgebra-429",
+      "sha256": "8696f59519c3ae8380f60454376ceacfb5fe1f46d50a56c02a9de4e2fc7308b8"
+    },
+    {
+      "id": "prealgebra-434",
+      "sha256": "0bd7c98de4e52dd4344d85a2d324bc158004bcc4bc6aec6ef4703df17ed2fe8b"
+    },
+    {
+      "id": "prealgebra-438",
+      "sha256": "9699b5961f5a8f2abddb93d5420c0d9f1e546d6dfd80ca0cbc3ef8b67797ff1a"
+    },
+    {
+      "id": "prealgebra-439",
+      "sha256": "8723b40ac43c61d5de4ac19ac2b39e28442c4cb0293022555d2509d998087d3f"
+    },
+    {
+      "id": "prealgebra-442",
+      "sha256": "7c43ae2bf3d75cfcf75eee8187cf471463f5b7e48638f944144e6c38f5412d9b"
+    },
+    {
+      "id": "prealgebra-447",
+      "sha256": "09431f5138c09673241362f4234fe76df55c1694f0aac4561aa21ace3e9bdde2"
+    },
+    {
+      "id": "prealgebra-448",
+      "sha256": "97806f83864df6c864d069a51afaf543a583e16419f117af7d20082862074b7a"
+    },
+    {
+      "id": "prealgebra-449",
+      "sha256": "f6f0d6b54166347eb23aa04d56c4f4498694953b2d334664ad80821d8d96fc14"
+    },
+    {
+      "id": "prealgebra-451",
+      "sha256": "56872815926cc016215c7e8dd63b31bc357eaf9e4af7c8b48dd35a504dda85df"
+    },
+    {
+      "id": "prealgebra-461",
+      "sha256": "5b54ece6445907dd34802d4f34b7d01c20047e0585700da752c453ecd57f99af"
+    },
+    {
+      "id": "prealgebra-467",
+      "sha256": "d61d2a0ec53ddf7d0e573b2a68ae4fcf0ba8a31c50464f71459c51812861a60e"
+    },
+    {
+      "id": "prealgebra-468",
+      "sha256": "b3806ec57714f371b526481bc0202fd40da1e54dd31c55282aa89f711f5292d5"
+    },
+    {
+      "id": "prealgebra-474",
+      "sha256": "b6dbf8f167ffc7829a0fdbbd9e3e3f975b19a3eecdf92004fb772fccdaa1f4fd"
+    },
+    {
+      "id": "prealgebra-487",
+      "sha256": "fa2127e90559816954c8963070d3f0ed97114b1f36ca8fe8150bdba96f2b30de"
+    },
+    {
+      "id": "prealgebra-493",
+      "sha256": "5624c7da9d7fcf254b0ab6ac653e883233bd7a0ea841d02fc6a9fd8a3e2ff5ee"
+    },
+    {
+      "id": "prealgebra-507",
+      "sha256": "d2b6058e00109fa3498b9951112a96f492e5c9420467f097d886baed002f9e30"
+    },
+    {
+      "id": "prealgebra-525",
+      "sha256": "c2efb4e816c48b0ea58a6c48934352cd1ba7bf237b7c1cb3e258fd6299efb068"
+    },
+    {
+      "id": "prealgebra-526",
+      "sha256": "860077ce0b3cb965e321015a69ad53880ec8fc7581d14ca513af05003e3ca665"
+    },
+    {
+      "id": "prealgebra-536",
+      "sha256": "8a0302e2eaa628b70060ab0f09ce6b34c88060e5eb5cb31b1d7ee8081865b979"
+    },
+    {
+      "id": "prealgebra-541",
+      "sha256": "d11d2b547682b718c5aeb9cd9d76beb4284853ae26b61786c90f6498f53939ea"
+    },
+    {
+      "id": "prealgebra-542",
+      "sha256": "298bc1562379ec5878314eacdb4f2a169df4fd1f66bfaddb8ef25ee5d6aeb1d5"
+    },
+    {
+      "id": "prealgebra-549",
+      "sha256": "25b2d57d8d4a6acdcc909454db4f9ad2e240971ab44a13c4147e8cf1f7b93803"
+    },
+    {
+      "id": "prealgebra-582",
+      "sha256": "23362c4263679ac1b2092771085e9e8b43295890735867149383d616648dd42d"
+    },
+    {
+      "id": "prealgebra-589",
+      "sha256": "bc979d011910116c32598578ce181de5a5f3b06bb9e21e91a8189d25fe03ccbc"
+    },
+    {
+      "id": "prealgebra-603",
+      "sha256": "8e50a8e6b696a799195b39199feb44fe3e0cbe82da05e3e8bcb370b9d272ec47"
+    },
+    {
+      "id": "prealgebra-606",
+      "sha256": "d07ae7b7c4ad436f7d187eaa9fee797e863365eb742fd8aab9072a7cc3ce33a7"
+    },
+    {
+      "id": "prealgebra-615",
+      "sha256": "d39a01e137fe8e43bc855ef39265a3e5f1f07764f35a59f95b557b12464779e5"
+    },
+    {
+      "id": "prealgebra-641",
+      "sha256": "749a96ea834d2a7f76ec612b735f0ee87fe92302e085ac5b0e7a9f96e59006b0"
+    },
+    {
+      "id": "prealgebra-656",
+      "sha256": "59ab79cc1378051011883880733a934e72b8f39ffb26b640baad6444e46c356e"
+    },
+    {
+      "id": "prealgebra-669",
+      "sha256": "4dd16daf8cb99994555a3d35a7cce2843c1ecee0ae27b9b352746732ce31b39f"
+    },
+    {
+      "id": "prealgebra-696",
+      "sha256": "b063903ff0b946692a8cd3cbc3340fa382f2a7d0721f11ffe3d674970f850f7f"
+    },
+    {
+      "id": "prealgebra-702",
+      "sha256": "30fee7f21ede2570e6a78a4399c0a2b8128a0f118b000fbb655ee4d8c56add30"
+    },
+    {
+      "id": "prealgebra-704",
+      "sha256": "da0f4322d1f1ceadd95e57607355112d4cc8ba42d575cfffdb8ef74f4d859ae6"
+    },
+    {
+      "id": "prealgebra-718",
+      "sha256": "2720b6aa81c687a61101213df7e251f5c24736e08f5d66abd09a03f8d539da0f"
+    },
+    {
+      "id": "prealgebra-726",
+      "sha256": "bb29e17129da634f5dbfeb99a39b3847ece9354148a9b9c8741dc58e5ec22dd0"
+    },
+    {
+      "id": "prealgebra-736",
+      "sha256": "5f9890e0d7a6162e7bc71f679d26b3ededd7f96c6e1d7b329625903e2c13ab1d"
+    },
+    {
+      "id": "prealgebra-745",
+      "sha256": "15d8f3cf46e0830b4691e5db208eb927cb1c45cd92f7a35646cddc1939b104c9"
+    },
+    {
+      "id": "prealgebra-746",
+      "sha256": "1800dd992d6db1cbb290195743f2635a1cfb166ffa6fb41ff6d5d728de1da469"
+    },
+    {
+      "id": "prealgebra-747",
+      "sha256": "18a0e49f1024c8a023c05575c58e42a91a7c68040d6adee7e1f3671b50fba53a"
+    },
+    {
+      "id": "prealgebra-748",
+      "sha256": "da0d486b9c03f3fbcdce0fa17543abd461addb26dc9660376fe027cd2e2fa4a3"
+    },
+    {
+      "id": "prealgebra-764",
+      "sha256": "a77f57943902aa49f98551d710e0473dcb76b60117db05438442c67890fe12df"
+    },
+    {
+      "id": "prealgebra-790",
+      "sha256": "e1fb0710afe83e948172a9e81955a9bd0b3e5c28b0d72c07cafde025cf8908ce"
+    },
+    {
+      "id": "prealgebra-817",
+      "sha256": "c9ecebf3c4904af2fd0aef8fc6d6b87a7de99022d53d99e2104c4a557d49f367"
+    },
+    {
+      "id": "prealgebra-830",
+      "sha256": "9df50434810b231a5da45952ffd52628da354f702d2918816b529ab9033710d7"
+    },
+    {
+      "id": "prealgebra-842",
+      "sha256": "9be477539f596c9087dc7b0033f8f8e9fa97354c0000fe4a5713c2644b729a0f"
+    },
+    {
+      "id": "prealgebra-844",
+      "sha256": "c1894c802464c846978808896e72bc18e06a656dac208ef9af2e1295cf8fbe74"
+    },
+    {
+      "id": "prealgebra-848",
+      "sha256": "039c69092135f645e37ba7f1bf6ab569bbae771b92a5b2a0bb238dac0595ee44"
+    },
+    {
+      "id": "prealgebra-849",
+      "sha256": "a565d6272847b2d80a1e0d4bf7dc1d080a248f17076eb3540aec65d8a63a1420"
+    },
+    {
+      "id": "prealgebra-852",
+      "sha256": "add6f1d413a47531a7666185c4a70775dadeffe7b5aad53d50c6897401f5a94c"
+    },
+    {
+      "id": "prealgebra-865",
+      "sha256": "785eb263a0ea6189bd8dd7da719b0fab5200319cd96712aca874005a132bd44d"
+    },
+    {
+      "id": "prealgebra-867",
+      "sha256": "01e6dc4a794efce2031c31ed6cc625b7c1c6a2402eb9a39321a5935315a8b3ba"
+    },
+    {
+      "id": "prealgebra-868",
+      "sha256": "43767ec6bdb6b2118dcdcf21ead397523e6e6f770425806130f0d693f9e4ac12"
+    },
+    {
+      "id": "prealgebra-870",
+      "sha256": "1eab0bb520f652246988f56ae2fabadb412d5fdc3ec94c21dccaea24586c4978"
+    },
+    {
+      "id": "precalculus-16",
+      "sha256": "8f0a391f8a9d880933cafce534d117a988ee26a6f22337c1d5c9fe274583bee0"
+    },
+    {
+      "id": "precalculus-17",
+      "sha256": "e9734787ba382ef0d5fbe29345a6a498e2d9b2f66594b8cb1535594e0b52c1cb"
+    },
+    {
+      "id": "precalculus-41",
+      "sha256": "bb7dcd9000082bbbb1a0b4d8565e133b3590f3d2f82570b0176610759742ee1e"
+    },
+    {
+      "id": "precalculus-81",
+      "sha256": "08332b9a9c593e1c1fe9c472eb3f1932cdff80672a4074520c7206343731516c"
+    },
+    {
+      "id": "precalculus-102",
+      "sha256": "468c48e342184100e5a572d3adb7428a8b043fb2777d0243e9933231574f5607"
+    },
+    {
+      "id": "precalculus-112",
+      "sha256": "b57bcc8c12b4f6bf26e41880988d462f050f953052b9a1d18a05ce68c4877fa9"
+    },
+    {
+      "id": "precalculus-163",
+      "sha256": "b34701d332f57e650119b254dfb5d346faab12e5a73ed84f2b254cfb3a8e5883"
+    },
+    {
+      "id": "precalculus-165",
+      "sha256": "56ece75c9ccd89805a05651a2d6115833c6e701cf2d73b901e9fcb7b2bf24d7d"
+    },
+    {
+      "id": "precalculus-169",
+      "sha256": "5b5771aa4d51386394591bc2d5839560f1f5a1dade69f19af523111272c011ae"
+    },
+    {
+      "id": "precalculus-176",
+      "sha256": "088c8d3224a6f243e7b04e0209d297dc298e0d2f2ede7d80689d284594ffa9d7"
+    },
+    {
+      "id": "precalculus-179",
+      "sha256": "84898409178d8b5457c3621e5d08fd0f4e17a30ca91c19b1d6861fa4fa4a0dfd"
+    },
+    {
+      "id": "precalculus-195",
+      "sha256": "52477511c66272639c85c8a07a5f510952df6d6ee915f1fbed442b4946837daa"
+    },
+    {
+      "id": "precalculus-200",
+      "sha256": "f21979ae0e3ac09d8ecce8e7c6b9887586549a4ef4c93d81ff0b1c4e4efe4b94"
+    },
+    {
+      "id": "precalculus-221",
+      "sha256": "133fceab349b43c76c5f7234830008cc71f1d2246d3668725812e36697beb15b"
+    },
+    {
+      "id": "precalculus-224",
+      "sha256": "fd0f5fa790fd6bae303ec50faac343a17d32ae969f3ab9cd73ba36b1450442be"
+    },
+    {
+      "id": "precalculus-228",
+      "sha256": "c1c1e0b805d598a69d9737dc0c5e753f3effc43f6fd7be01b64548aa7b3a5fe0"
+    },
+    {
+      "id": "precalculus-240",
+      "sha256": "185237df0bdda292fd9caaeebfda5a64221769a2f50c933b20dfca8bc47828fe"
+    },
+    {
+      "id": "precalculus-255",
+      "sha256": "9e4eb1ab714f1a630c0ed21005a55379bfe0a482978c01d4025f526ff236c1a7"
+    },
+    {
+      "id": "precalculus-274",
+      "sha256": "faa255ade1eab4cdd3eb74f52dd7bbee039c56d8648b2d28a1fe6910767eb96f"
+    },
+    {
+      "id": "precalculus-297",
+      "sha256": "670bfb725d44c11cc1ae08a90d8533f9edf392be3dc74e147e1491958212b356"
+    },
+    {
+      "id": "precalculus-314",
+      "sha256": "1466bd780b823aced66003c8b98f06a86250d97007f3bc1261b7ae6653c97e91"
+    },
+    {
+      "id": "precalculus-362",
+      "sha256": "cdef8ab79d161970b8947256e90601264817c32ad620af9af320ef54cff9db93"
+    },
+    {
+      "id": "precalculus-425",
+      "sha256": "1564424bff951d3a0a11f3ce79f84486c6d0877f7274a38b60366df5b7e25f27"
+    },
+    {
+      "id": "precalculus-438",
+      "sha256": "3a61a7eda20fe8d231ae35f94d2a71f0eeb66a7603ccfb7fac5186f46175066c"
+    },
+    {
+      "id": "precalculus-455",
+      "sha256": "fa944dfc66f05291fda9d6430a7e4e94a2247425781dfa35aabebbf878e7d42c"
+    },
+    {
+      "id": "precalculus-457",
+      "sha256": "6fb7c6cc829830c36bb4311aba010ab1db0fc12edec4ed3e716475910c1e4f20"
+    },
+    {
+      "id": "precalculus-471",
+      "sha256": "296755ddfe38c57a704ac9c8ff52804ac632c1f1228fb78b98daa089f5253118"
+    },
+    {
+      "id": "precalculus-476",
+      "sha256": "f1735c5ee7a9c29aa19bda8e0dded5766e5667632216056ecfd56c0253184dbb"
+    },
+    {
+      "id": "precalculus-480",
+      "sha256": "78d54164c3a7055e6a21e7d1d122b0d1cbf37a71ac380134a5ccd0c6c75bbc9c"
+    },
+    {
+      "id": "precalculus-509",
+      "sha256": "d4449af628f28f896e7ea163d55c223f9a39564292a71aa9545d36186a997f83"
+    }
+  ],
+  "name": "math",
+  "seed": 0,
+  "sources": {
+    "math_test_algebra.parquet": "0e04a850dac9cfc758eac0c80afd2d0cc65e29ea72f916c8ac1045b12af937f5",
+    "math_test_counting_and_probability.parquet": "c324818949c75a6227c0328a8499d58023cbbf6757cfc1736f5ab24cc8d87966",
+    "math_test_geometry.parquet": "98720f3a8134ad9784fd8951195245264495df03ffc5c9485a9a54ff5ae2431a",
+    "math_test_intermediate_algebra.parquet": "e859f72486c951c2017da880541ca729940eaa986b0364eb23e238983df9bfeb",
+    "math_test_number_theory.parquet": "ba156c9c9fa2040836ba12135fd964e6e67d6bccd8c469ec4a3ad941f8f6fbe9",
+    "math_test_prealgebra.parquet": "301e5d8ade5c7b5038032532e498bdc9dca799e7f1061a63f2e7d980803240cc",
+    "math_test_precalculus.parquet": "da37474ba3761ae5727af3844a7ba963a735bd6a14c65e6137593669a4fe3b9c"
+  }
+}

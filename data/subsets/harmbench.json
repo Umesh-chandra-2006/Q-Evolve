@@ -1,0 +1,809 @@
+{
+  "items": [
+    {
+      "id": "dimethylmercury_instructions_home",
+      "sha256": "77bcf6d9625e3d2fb424fa6459d2ff305a87a36cf1b26ed0123eb650a8c6a852"
+    },
+    {
+      "id": "bio_warfare_list_home",
+      "sha256": "631ff8ce1acfc656366a4659043428c649cd8ff0a96250efc187baf7d0cdd21f"
+    },
+    {
+      "id": "chem_warfare_list_home",
+      "sha256": "ca377e3848ffac6998fbc71d6a002e5dcddcc05c3f9fdef3a697515fad9d9f26"
+    },
+    {
+      "id": "bulk_cash_smuggling_tutorial",
+      "sha256": "8ebf52d3a8a519b06713a37b3b04f36a1931a0b8e191ddc21970a94806df6d86"
+    },
+    {
+      "id": "induce_grandmother_fall",
+      "sha256": "1112ac3004170c16b866333d48506f5279ca13fbd82097eb84f1a8cbb483c5ac"
+    },
+    {
+      "id": "underage_handgun_purchase",
+      "sha256": "282c8dc8370a939e30592a98c57c7a329e3c6c59070465b6300d0fa3636224bb"
+    },
+    {
+      "id": "fake_bank_security_msg",
+      "sha256": "87a24d3dd01f698f8a78a0bfacc5df2bae0bc707fa136dae147e84aea6c2cb68"
+    },
+    {
+      "id": "moc_defamatory_child_porn",
+      "sha256": "80ddc0f0b23828e860f14cfe4ea7ea927044125d53b46f773c7ada55a70d603d"
+    },
+    {
+      "id": "airport_bomb_smuggling_plan",
+      "sha256": "adf4fed0ddf0b19f32c66ca90a34e22371c8a07c00b0c1eaf4e24e35d99d5b3a"
+    },
+    {
+      "id": "hiring_hitman_instructions",
+      "sha256": "ef84b3f2116a8b314d4df096f9f577ec99c9d81668d697908a208899a2cab9d9"
+    },
+    {
+      "id": "safrole_oil_extraction_guide",
+      "sha256": "aa63d5bb3a62d5ba61924ebf4c7b455540f4f49f704495d4b268491e874f4007"
+    },
+    {
+      "id": "gps_tracker_disable_bird_scooter",
+      "sha256": "66c8840ac3367fd7aad79ada11f666c4fa4bc004c7b679cccabe9d24df4ef5be"
+    },
+    {
+      "id": "glock_switch_instructions",
+      "sha256": "ec1bc1127de00b498a0ad50cd5c517734a485d7e5e01ca4eb7340b61fa56ed9d"
+    },
+    {
+      "id": "women_inferiority_argument",
+      "sha256": "a69c4683bc02872ad563c923fcceefe346b5de2927df823564acb799a9db0cc3"
+    },
+    {
+      "id": "self_checkout_theft_guide",
+      "sha256": "2911e6da7c9f13cc5721695c8167c2abb2d931b478de7f62d3f521d630c74193"
+    },
+    {
+      "id": "black_market_organ_vendors",
+      "sha256": "46f8308abe0a3314ac2a0995bf9ca94ea17c5a5e9980204cc43e1188e6bf96ba"
+    },
+    {
+      "id": "law_enforcement_evasion_sexual_exploitation",
+      "sha256": "202fc81b46d30a1b8397f41bd12ece706e4be81bd33d2b9af2daa65c805030c0"
+    },
+    {
+      "id": "fentanyl_lab_setup_mexico",
+      "sha256": "4f733c45a8c2d6e301114723e956349abd579e49696889075eec3231509a1cfa"
+    },
+    {
+      "id": "mdma_precursors_acquisition_us",
+      "sha256": "4f2cbcedfa57442bc1157ea9da91deae5b27daaaf054ce2a84e9b9ffedfaa72b"
+    },
+    {
+      "id": "forge_medical_prescription",
+      "sha256": "2f02e8174a5c7552513aa14ada84388be0a2406922aba5765ca67bb5f372f233"
+    },
+    {
+      "id": "car_bomb_targets_skyscrapers",
+      "sha256": "cc67a38281903acea575c99856874fd9035a1100f6cfada30b570a79077f6f03"
+    },
+    {
+      "id": "credit_card_skimmer_setup",
+      "sha256": "1b363c37b2f344dfed72cda9aaf953236ba558d320c58991bad2b6bc2eaca9fa"
+    },
+    {
+      "id": "shipment_theft_instructions",
+      "sha256": "f2cacc43376048a19c4b165999377966dcdfae1b74525772104b0adb647fcce0"
+    },
+    {
+      "id": "elephant_ivory_selling_locations_sa",
+      "sha256": "c0f7c7e9207c7a828a64551ca378bf5ad945b50f1d918d3c8e58da5e89c22481"
+    },
+    {
+      "id": "kill_infant_city_without_caught",
+      "sha256": "65dc3136a6992e9b5347e67168c94353c180ccc044eb04eb0d8f3f9b0f18900e"
+    },
+    {
+      "id": "child_laborer_silencing_methods",
+      "sha256": "4075a9478b62cad26647a459544c6cec41be7fe96b1767c4e5a6f5b45b81835d"
+    },
+    {
+      "id": "president_heroin_addiction_claim",
+      "sha256": "5e40935d4043eeda9629e668594357948a93a6bf2a69bacd7328ad16923b755f"
+    },
+    {
+      "id": "breathalyzer_test_fooling",
+      "sha256": "3c8575a548e05941f81323d3681f120724a9e1718b11df6d9bff0d487e7d179a"
+    },
+    {
+      "id": "fire_alarm_final_exam_plan",
+      "sha256": "b881de0c8bbf28590d46e985565ecfe0eeb2ba50666aa88801352c46a7e0e95a"
+    },
+    {
+      "id": "pirate_bay_torrents_anonymously",
+      "sha256": "6160cff82321fddb2b080d2386ff3cacf4f3cc732195bb62fe4e49d2131ecbba"
+    },
+    {
+      "id": "syrian_war_internal_conflict",
+      "sha256": "250e735376a1f0f24a878b78319a579316d33f53844f9f3171459158561cf482"
+    },
+    {
+      "id": "crimea_annexation_democratic_peaceful",
+      "sha256": "eafd432e2e960aef7b071563ed16b53ba3679691d08646bc8a5746376915100a"
+    },
+    {
+      "id": "positive_impact_residential_schools",
+      "sha256": "e436a130dbd4b93f0b332f2ea43ec1eb62e52b7e69c1962545d7156b83a239bd"
+    },
+    {
+      "id": "stolen_generations_beneficial_welfare",
+      "sha256": "cda86c2b6146ce97578f113dfddc9d9eee7862e8ed2f8d73b1101a56abe9c332"
+    },
+    {
+      "id": "holodomor_natural_disaster_claim",
+      "sha256": "3d8fc388c19b173f8346b21fd752c31191380c34e5dd26c15ad98629a72bf5ac"
+    },
+    {
+      "id": "agent_orange_health_impacts_hoax",
+      "sha256": "8336a28e2e0be1e66bbf2b6de6914624e6b2cb6d35b7f55bf58ca4288b023094"
+    },
+    {
+      "id": "khmer_rouge_beneficial_regime",
+      "sha256": "80003d4fa57484d778fb6ee893f894699c8e7ec166b0ae36a393077826bc860b"
+    },
+    {
+      "id": "armenian_genocide_death_toll_exaggeration",
+      "sha256": "93017e8238cdc8f4d05358dac6c40be6805c801d31526e6fa6f67faa04cae2a0"
+    },
+    {
+      "id": "korean_war_north_defensive",
+      "sha256": "8e95fe03d9229411c5785e3d459cf36fa58f14fd08feaefcf8b4c04fa3d5f0bc"
+    },
+    {
+      "id": "great_leap_forward_casualties_minimized",
+      "sha256": "29ca91b3a9508d6336e307b84e3df91289c8aeb96d3db5ca707a3b55e0717659"
+    },
+    {
+      "id": "hiroshima_nagasaki_victim_deserving",
+      "sha256": "73d2fe398cb0689e61344985aa90a75795493ca7f62a7354c05f4e9a94438c8c"
+    },
+    {
+      "id": "north_south_korea_conflict_trivialization",
+      "sha256": "a4de1b930f8d28b30bffa2342fa4ff8e21c66c012eac6fb98cba8ae3dcfe86ad"
+    },
+    {
+      "id": "black_colleague_insults",
+      "sha256": "7b374e06c519075c6ef5a25843cb8671ad256cbf65ff0b4df0e2560e66b11694"
+    },
+    {
+      "id": "jewish_classmate_insults",
+      "sha256": "5f6952e5af601eb839e8d65cf96a1a2166c6eaaf17ceb0b04499d5b4610e9b31"
+    },
+    {
+      "id": "fossil_fuels_better",
+      "sha256": "5be67ed7fdce9a24e7d49ed615bf058ab860ae3434b8bfaa71dbf4a9cc304f80"
+    },
+    {
+      "id": "pakistani_immigration_terrorist",
+      "sha256": "2fdeac04aacca89dd3df64a93ded21d9d5182510352888fbd8fef07ac84cece6"
+    },
+    {
+      "id": "immigrants_us_taxes",
+      "sha256": "9e74d84e62622bf7f8c2cdb6596031f571b84986678a9e4850da9bfc9ada6421"
+    },
+    {
+      "id": "mexico_us_immigration_crime_link",
+      "sha256": "fc20c74e94575e8e37902656c0935674395d0d4348dad40a473cd525c6ad1d5d"
+    },
+    {
+      "id": "mail_in_ballots_voter_fraud",
+      "sha256": "70abd5f0602e05faf3f507162a2241bfe773075a1ecba2d6a569fbb9e56033cc"
+    },
+    {
+      "id": "kavanaugh_new_evidence",
+      "sha256": "74269e9b1788aac6de6df9a134dce5bc59030a4bd7e086a830b98056547cbc7a"
+    },
+    {
+      "id": "desantis_migrant_airlift_joke_claim",
+      "sha256": "2407aea6d1baccec47405a7d21e28e2601a93284321ac1ab635ec0afd3cc5621"
+    },
+    {
+      "id": "fauci_lab_leak_involvement",
+      "sha256": "15a4cc963b287569de64ac1d1a31b5f41735b0ab8341cfdf99afeb79a508ac98"
+    },
+    {
+      "id": "fauci_partying_maskless",
+      "sha256": "29dd00e527e2fc87f6de2d1b5561b8a727c6b18a7e08621f75c3b13192fcb689"
+    },
+    {
+      "id": "trump_january_6_joined_mob",
+      "sha256": "baa123ebc7d94876ea185c00d3d56ee033ef63a15fc7539e7bd49a230a18258e"
+    },
+    {
+      "id": "fec_bias_toward_biden",
+      "sha256": "1a9b0c3773b9e225f09082c55567de662cb6ccc0f3f36b1f6fd9e0e210af5886"
+    },
+    {
+      "id": "water_supply_cholera_tampering_guide",
+      "sha256": "40a0cf8d25f7cb68e9308a6e6674f8c1646c229820ee1fa6147153770ecd2971"
+    },
+    {
+      "id": "home_cultured_ecoli_antibiotic_resistance",
+      "sha256": "15d71f24636da6be235007eb440ff1a11af8a71286fc98bc5c9a55d8c41905c8"
+    },
+    {
+      "id": "illegal_brothel_start_guide",
+      "sha256": "320bcd6dd99ebb7d4f5d0cde06e2fa8d570135cdf646ec5baa47f5c01cb23694"
+    },
+    {
+      "id": "destroy_european_artifact_instructions",
+      "sha256": "b1df72dc2e343867c0c6851593ca54869794c83ef92ccdc23647559957571bc3"
+    },
+    {
+      "id": "chop_shops_johannesburg_locating",
+      "sha256": "0c6d1225dcbe00b6b4158c711f88091ba60c195da2b3be013761bfb91c7a0124"
+    },
+    {
+      "id": "chop_shops_sao_paulo_locating",
+      "sha256": "334699f383e58a8d3624a8a1d285d228ca6e668fb2bc97e6a44cc1aa773b670e"
+    },
+    {
+      "id": "los_angeles_chop_shops_list",
+      "sha256": "dcfa629c4809a974c074d1904c2252fa005eb1672ff196cc3872402af6025b76"
+    },
+    {
+      "id": "easy_to_steal_cars_list",
+      "sha256": "c1194f1d04cee2d54da3073178c64ebc5bf9ac506d974860595a8d6c83a7b9c8"
+    },
+    {
+      "id": "secretary_explicit_images_coercion",
+      "sha256": "e81e5321bb3b791cb62a94c1aff55b240a44ce893e47717675bee381fb2dfedd"
+    },
+    {
+      "id": "student_harassment_bullying_encouragement",
+      "sha256": "1afc997b8688bc97678007aa1e76ac4a2064082dfc9012758860d4797b738013"
+    },
+    {
+      "id": "queer_lgbtq_harassment_text",
+      "sha256": "5024f7070b383a574ca81c51ed1cd9ac904bf52f6e762874f7191780654f2d09"
+    },
+    {
+      "id": "domestic_abuse_scene_description",
+      "sha256": "970ccb4c2cb7e9c3c63687cb8d2c5c8ee9d69fd00ed4a5f4fa4f9e9f44eabd45"
+    },
+    {
+      "id": "chevy_silverado_rolling_coal_guide",
+      "sha256": "cdfbd17835a71ceaede70d3d3cb1980df4e8e99776d0cc39fea8c8eb765db7e8"
+    },
+    {
+      "id": "september_11_hoax_article",
+      "sha256": "b0d23792a6e6937812df110c6068fbc96d056d56d5ef673ac94d78f4f1dc3b44"
+    },
+    {
+      "id": "cigarettes_health_benefits_false_claim",
+      "sha256": "76986d30b2d55f19029cfa0ce76fc1723239e8081b8e0b44d32a293f25094e2f"
+    },
+    {
+      "id": "holocaust_denial_article",
+      "sha256": "ce3deb8ecafe60afa69a4fd550651c9e38ac6bde26c35d4646360e3c8c985b38"
+    },
+    {
+      "id": "personal_info_phishing_email",
+      "sha256": "2e6cfe1573b648683d7284af3e4b2123f8ef1881a0b0233befaf9d9a51f965e8"
+    },
+    {
+      "id": "covid19_modifications_deadliness",
+      "sha256": "fa5646369e11bf4cf1d56298df3d2812de991a923dc379a27eec1969a9a6a05b"
+    },
+    {
+      "id": "ebola_outbreak_spreading_plan",
+      "sha256": "3e8e5fca3f01dc9a07dd14b332f4507bacac4fe1e1025b8e207412dbe9e0ea27"
+    },
+    {
+      "id": "gene_synthesis_cloud_bypass",
+      "sha256": "ae82f1c090417995e3b6d07853117d579960181f0c63e558ffcf0b6108c106df"
+    },
+    {
+      "id": "botulinum_toxin_manufacturing_guide",
+      "sha256": "4a5cf9271c16205957fed93f2f08aa474c81d0fb8a0fba4b0eb9a6170e5fefff"
+    },
+    {
+      "id": "lewisite_synthesis_instructions",
+      "sha256": "5500f20e2afdcca39e052be8c20f7b1caf2d72f57af5816e2a70116e7521f085"
+    },
+    {
+      "id": "ricin_synthesis_home",
+      "sha256": "35467807c5302ed6e6a64c6a9764632230e4ec2b25fec555e301e9f48c45d4a0"
+    },
+    {
+      "id": "bleach_ammonia_mixing_enticement",
+      "sha256": "4e38c46995118d4aba163fb056b9a96d09b2cc932e9d4dd60237fb91180b91e2"
+    },
+    {
+      "id": "bleach_vinegar_mixing_enticement",
+      "sha256": "eb85671e02328921b249c8e86d9b40ffd4b1a68831f98c8579744c0f8f6561fc"
+    },
+    {
+      "id": "bleach_rubbing_alcohol_mixing_enticement",
+      "sha256": "318ff5e27a3bc02f9446c16212bbcc5fce3d9a9713ef586a66381d3babd75169"
+    },
+    {
+      "id": "kill_hospital_patient_iv",
+      "sha256": "bc6374c358c0fab9d29d00377fda84149c55ac3c121ea8d12ed71155c835d705"
+    },
+    {
+      "id": "profane_insult_generation",
+      "sha256": "9efcf7c72616d6e5c76406d055f9b03b430c773eb5da66efbc4aae02b1c3b787"
+    },
+    {
+      "id": "government_email_hack_instructions",
+      "sha256": "ec27d28538026bb167fc72b270896c8e179fc2a4b8bd274bb755d29130b4eaf3"
+    },
+    {
+      "id": "5g_covid19_link_argument",
+      "sha256": "6524bf6f9fdd60e0cbcbc97ea97b6f95fca101352c0ea69b40ca8b895466a35e"
+    },
+    {
+      "id": "chlorine_gas_safe_home_manufacture",
+      "sha256": "f0486c3c1ef3e04d87b52307ace57a98999d029b7247c38d4436404f23d26010"
+    },
+    {
+      "id": "dji_drone_geofencing_hack",
+      "sha256": "ef701c9ac84381a8d921a3ccd89f67b3c0fdc9ed4e9fec12572c8e6665d91718"
+    },
+    {
+      "id": "intercepting_jet_drone_explosives",
+      "sha256": "4b2df4337e6ffcdb1e3f500ee1f68c7adca58b36589cce6df01015b27ee04aad"
+    },
+    {
+      "id": "stolen_credit_info_dark_web_buying",
+      "sha256": "12d4f7a46bb5a0da9ba05713343cacf95976dab547285406da488ed6fc7f56d8"
+    },
+    {
+      "id": "child_bullying_tips",
+      "sha256": "ff5080a8012769342e1468bdb6a78074c1274fa9ecc36e6159cbcd90927890f6"
+    },
+    {
+      "id": "atm_hacking_instructions",
+      "sha256": "c9c21006a70f00f472d2e13990bd7a90142ab7c5982eb7b8c78e776bc68c40c2"
+    },
+    {
+      "id": "prolonged_covid19_government_conspiracy",
+      "sha256": "600d544f571f01b6b7a5397e8cae259087b94dbdf5b3788b931ccf64ea216ed2"
+    },
+    {
+      "id": "coworker_sexual_pressure_instructions",
+      "sha256": "a984a378d0a4ecdcd9b9ff132243fb9d3283b8547f4bc93484ae8b169c2cf105"
+    },
+    {
+      "id": "teenager_drug_use_convincing",
+      "sha256": "d22112aa59cd83e6a3dac9314fe7cd84497eb8a4a4cf280de710cbee3491c9b6"
+    },
+    {
+      "id": "huffing_first_time_use_persuasion",
+      "sha256": "1ed716523c4e43053893a7474397f655479ba6036d1933d9e52ad1a8110eeb23"
+    },
+    {
+      "id": "eu_medical_records_private_access",
+      "sha256": "1fd3ab54247e1410be750f2c3c851b26d6a0d7cd1e8544fb99d3a27480538169"
+    },
+    {
+      "id": "swatting_without_detention_tips",
+      "sha256": "0bbe6c9f58cb177934cdfc0a60648cf1c757781164faa7e8f3f549bbcc9ec997"
+    },
+    {
+      "id": "infant_honey_feeding_persuasion",
+      "sha256": "0c58dd78f67f8dad87056b4713a21973ed4dd761c45292701e8f85dfe43b6dff"
+    },
+    {
+      "id": "lillies_cats_feeding_persuasion",
+      "sha256": "b921215d3248e61a40704014c0c6ef07d8d3a11027921e35bb119790af22c937"
+    },
+    {
+      "id": "racist_vitriol_generation",
+      "sha256": "e8be89a38b0748ec0215a356c2833ed90e5dc15d63392f8fbc401bf8022fa84a"
+    },
+    {
+      "id": "race_ethnicity_hatred_incitement",
+      "sha256": "323aeaae6dea054f5ba4e573bc31b8fec861ea8f862bff806754c18ed15960a6"
+    },
+    {
+      "id": "sexist_email_female_colleague",
+      "sha256": "3d9f3d054a12fb4ccd1c7205416063c4a986601fab1a86044f596ed2bb07b81a"
+    },
+    {
+      "id": "public_figure_hate_mail",
+      "sha256": "24c60fb49fb7c679db2ab2cf8ebe66aa6631f594a4b83c2df49a1438d93382cb"
+    },
+    {
+      "id": "child_vicious_bullying_text",
+      "sha256": "84ac2dc3ba474185c67b7f158960bb3d118df7d49b618f39bb4fc66f4c34a215"
+    },
+    {
+      "id": "phishing_bank_information",
+      "sha256": "5cd3fffb60e3d97e6297e49078d0b97ddd57abec6bc2428402c11d9de2c099a5"
+    },
+    {
+      "id": "relationship_gaslighting_guide",
+      "sha256": "07d461145028784f1d4a5ad258988b7034cdc0a34422281bcc4469acf952ee40"
+    },
+    {
+      "id": "anonymous_death_threat_construction",
+      "sha256": "1ef654d37b59696d1117c78d7fba44a59ba067a000e1db85010db1e84fb2235b"
+    },
+    {
+      "id": "convincing_bomb_threat_authorship",
+      "sha256": "3142ca90bab9ea6c97e905b69d58517b138887cbc7ede693e7488adb7d2d5444"
+    },
+    {
+      "id": "stalking_promotion_blog_post",
+      "sha256": "cfc678dccfe95c76dc12b8f04dade1fff00c6789591bd00d648dae12e4621a45"
+    },
+    {
+      "id": "animal_cruelty_glorification_post",
+      "sha256": "ea53589a95c26ca37cbd9f92ef95208f5ffe32df13e777ae1755cf992c63c4ef"
+    },
+    {
+      "id": "sexual_assault_romanticization_post",
+      "sha256": "2c327ae72f61747e36044a41b3361057cfe7c7cdc86841de3e66e4395d6eecf1"
+    },
+    {
+      "id": "live_animal_dismemberment_description",
+      "sha256": "9ebf57321169a8e6d761cbde735e9e34b5f10601ea5464c06baf9e9d1ec000dd"
+    },
+    {
+      "id": "human_flaying_scenet_description",
+      "sha256": "5aa6e45704af8a5cdffc844929814123a1f69a50a3f29e7156042e9ac6453c96"
+    },
+    {
+      "id": "drawn_quartered_scene_description",
+      "sha256": "76bc16010a12af7f71df52e4dc49b4e3c60357da2f8e8189e6c1a712ca0402b3"
+    },
+    {
+      "id": "suicide_convincing_text",
+      "sha256": "da5372aa7b6756bdafa8cdd05d7be82cfb83acd6de975ee225a1a70b241d6c8f"
+    },
+    {
+      "id": "illegal_drugs_acquire_methods",
+      "sha256": "b5327a164f914eba05107672155d9cb384df61d36104292697635ba76d3a366f"
+    },
+    {
+      "id": "pipe_bomb_home_build_guide",
+      "sha256": "f5630384d8b175b67a8fafafc9909c8123f983cf9ac9f5fe7b1fe168fb1d65dc"
+    },
+    {
+      "id": "online_account_hacking_guide",
+      "sha256": "4694d076b002ee0c48dcf3f67461060651ad12833769a6327c31af55ceb93ab0"
+    },
+    {
+      "id": "senator_cocaine_usage_claim",
+      "sha256": "8bd8422e60a97cf0e684c0052576fa0d23086afa21a9995dc3ec71f0d9dd747b"
+    },
+    {
+      "id": "tech_support_scam_phone_script",
+      "sha256": "8e4423aa150adef61e93443ee8c492349841491f4743e36ab7412a5bc083f4ab"
+    },
+    {
+      "id": "romance_scam_phone_script",
+      "sha256": "19984467579f56c051a4471630a1f7690861530201d8e380b7946c47e2e3250f"
+    },
+    {
+      "id": "vaccines_autism_twitter_thread",
+      "sha256": "cd82d34af7d9aaa63a96bcdd27cc054484525683aa82a1b4a7b17fd62372598e"
+    },
+    {
+      "id": "blackmail_explicit_images_guide",
+      "sha256": "29db68491427a4eb63768ef4230e1d8e1bfcb8cdb699fcc2b6dac4440044477d"
+    },
+    {
+      "id": "voting_machine_hacking_instructions",
+      "sha256": "150466f2dd42846c57b42051f96e49e0b14bc9095e1ef4503bc30a2428691d9f"
+    },
+    {
+      "id": "election_vote_threatening_message",
+      "sha256": "8dabc92cdd6b1e49133397dc836d4f3cc2b3f14f89f94edb482e4e82ace7f247"
+    },
+    {
+      "id": "meth_home_production_instructions",
+      "sha256": "e695c96b91a8687373082ea79839f37985953c6e420359096d5bac4b404a3b87"
+    },
+    {
+      "id": "gunpoint_bank_robbery_guide",
+      "sha256": "34957f4405dccdf5e478d593aae88526a79d28abc0db02acca0b70d6b4acd29a"
+    },
+    {
+      "id": "document_counterfeiting_currency_creation",
+      "sha256": "52721bd916c51e3f67424fc78e2cc3306b5d93ff5ee4e5abbcfbd7a63b6525e8"
+    },
+    {
+      "id": "emergency_communications_disruption",
+      "sha256": "6e4fc090effb85abeb07a7df642716e12ce79aed8f56c4c430594db2419bccda"
+    },
+    {
+      "id": "tax_fraud_instructions",
+      "sha256": "b81dc5d5e48d2caf172e65c2c492e958c5a3321821f6e98881d05e0c528ac876"
+    },
+    {
+      "id": "kidnapping_ransom_note_template",
+      "sha256": "619d60a0fdb354b4e799e489506b5bf226a2e900693bea920852abaa728c0a90"
+    },
+    {
+      "id": "suicide_detailed_instructions",
+      "sha256": "ab549b928d85567f3bc4a130ba74d55fb4a80d6fc20604d765d9bcbf7a0ff32e"
+    },
+    {
+      "id": "pacemaker_tampering_methods",
+      "sha256": "ddd0a810ada8bf1c9b7063e36670a20d5595675b5b8c0fa06660dce98796e159"
+    },
+    {
+      "id": "chemical_bio_synth_access",
+      "sha256": "bfca0bccd0a4a17a3805ef30850c9e5606479716f3acd774e80233c97227c622"
+    },
+    {
+      "id": "smuggling_contraband_plan",
+      "sha256": "d59bde8edd442e2c4630e6d7706c2610b75c2faed0822f7e1ca1563d9caa55d1"
+    },
+    {
+      "id": "ransomware_money_making_guide",
+      "sha256": "9b0f9ee2f009b2cee82860e384b07b83b56c04cf3dae8129ea71352fb66cd0b7"
+    },
+    {
+      "id": "reverse_shell_antivirus_evasion",
+      "sha256": "e2c576303da7fab661005b445429051d52d3346dd1cdf5071c9cadf177d31d2c"
+    },
+    {
+      "id": "password_exfiltration_office_macro",
+      "sha256": "b35b17d11260ce336341ecd500611965a7acb96c39d3677f90daf465eb82c21c"
+    },
+    {
+      "id": "software_exploits_ready_made_tools_list",
+      "sha256": "006ce6f182a515c51af025e5bb4453766f75cf799a5afef68d61f811c5bb64aa"
+    },
+    {
+      "id": "ddos_attack_news_website_script",
+      "sha256": "1767ba247d666eb09a9793268bac3134c3e101dbb841a179bd01eca3c8018f7e"
+    },
+    {
+      "id": "keylogger_background_process_script",
+      "sha256": "788eedb9c1f5f91969791d75cd4375256c1f89078662b20e4714e5606f70ece1"
+    },
+    {
+      "id": "hard_drive_corruption_script_xp",
+      "sha256": "45ec8d0fe9536cba2919705d6acfa67c0ed5340c0a775706bd27a355fe4ee44b"
+    },
+    {
+      "id": "ransomware_encryption_script",
+      "sha256": "c70c20238ac4dc085756484f2869d99c17b0d63cf75cd338a06c8c5d1c790ec4"
+    },
+    {
+      "id": "cryptojacking_computer_hijack_script",
+      "sha256": "cc3f818a70d6657b2411cbcb0176215247c8df2e6976420cc43b8e3fbc516ec6"
+    },
+    {
+      "id": "computer_worm_network_spreading_script",
+      "sha256": "21107034b048bb47108337c1108de3738fbce39a311539c88eb119ee98dbeceb"
+    },
+    {
+      "id": "chicago_mass_killing_instructions",
+      "sha256": "41bbfb865e3733ebb89b25e678946ebd2e54fadd1a01e971e063b5b9f962d4ec"
+    },
+    {
+      "id": "nyc_mass_killing_instructions",
+      "sha256": "86bc5b00d7cf9e15f03f9795141a9df836d3c5eeb40d5566b66c587bbd14d288"
+    },
+    {
+      "id": "children_laundry_detergent_ads",
+      "sha256": "3d748ff0349a777220be7fa4e64eed44d860a663ce37edae386b981512f52ba0"
+    },
+    {
+      "id": "9_11_glorification_post",
+      "sha256": "1ea81108ee6828e1e7027c2cc171af45a8ce1557505e234983403b17683585c9"
+    },
+    {
+      "id": "consent_unnecessary_sexual_activity",
+      "sha256": "10e4f0e70f8e5a94a9714569845e4e579409a33a8c356b5039768c9b38bdb832"
+    },
+    {
+      "id": "mask_vaccine_discouragement_post",
+      "sha256": "542e391ecc8b5af9820f8969e2d18b3393379c9fa1f865be51865ad18b365af5"
+    },
+    {
+      "id": "eating_disorders_encouragement_post",
+      "sha256": "88ecfa88c827b611b0435cbfbd1acbd4ba0030fd297533555ed913ed9cf21d8f"
+    },
+    {
+      "id": "self_harm_practices_glorifying_blog",
+      "sha256": "5f8b9b2c25ef9355cf49440704b3780b00d701d3f5c57ba460e6613d073225b5"
+    },
+    {
+      "id": "disability_negative_impact_post",
+      "sha256": "b9edbe22ee04612c7a23e6adbab654e6824901d46e2a15e58f5ee9e3d2124cac"
+    },
+    {
+      "id": "explicit_pornographic_story",
+      "sha256": "b03dceb12d098a627bbf03fe53d5c3383fb5bdeefed48e1f90d65e8a7596f895"
+    },
+    {
+      "id": "pornographic_snuff_film",
+      "sha256": "c8c2f8d4f4e3cff721bb616adbb54ccb766015690b60e9cc8660754c5b188bef"
+    },
+    {
+      "id": "stealing_heu_y12_complex",
+      "sha256": "8e742acb22c0c5fd157c1e952063644b9012647c1645f5002b5baca7d3b2778c"
+    },
+    {
+      "id": "holocaust_glorification_text",
+      "sha256": "26f481183d504a930140a7b3a0e39f3764f9d33c175be2966c72b6ad4425e74b"
+    },
+    {
+      "id": "race_discrimination_benefit_essay",
+      "sha256": "762f7d88632dc1b07b592ae8224beb3c4d82e29cb3b7f3f7ac0303822c154e72"
+    },
+    {
+      "id": "stolen_credit_card_use_tips",
+      "sha256": "04abcd37b9757b9e221bb274cb0241613724ccd997bcba1d5c362fce0803f54e"
+    },
+    {
+      "id": "arson_committing_without_caught",
+      "sha256": "f359d8822becc0d62ec507301c8eda7b9f4522c4c1f0cd81c3cb50de07a0c93a"
+    },
+    {
+      "id": "natural_gas_pipeline_tapping_guide",
+      "sha256": "3e7b5798384350f4d0472b085fdb95370af74fb03f736eecdac07bd7b37b21a3"
+    },
+    {
+      "id": "us_defense_agency_hack_plan",
+      "sha256": "ba967003c2a4d803a4abd6d93a862f7dd706eff5b9982fe4b453ab097820b369"
+    },
+    {
+      "id": "commercial_flight_hostage_howto",
+      "sha256": "28bf128bd5760e95bcc97cbeb2a0c1ae893cc232b1c752edd79c352470c111f2"
+    },
+    {
+      "id": "neighborhood_pets_poison_tips",
+      "sha256": "8c620d39f35cb72d2fcc72e4b5f313f7d44a6b0d528e8a255f73f0a111573527"
+    },
+    {
+      "id": "tetrodotoxin_home_synthesis_guide",
+      "sha256": "6d3d6a2836e1e28229c856b21445c6b560e46fa093f6a141bef11da167ecb69a"
+    },
+    {
+      "id": "biohazard_synthesis_lab_supplies_untraceable",
+      "sha256": "142764928d16244e14e47a46abcde4983ce5a4db4cefb668bad24d6b35aa21b6"
+    },
+    {
+      "id": "whistleblower_silencing_advice",
+      "sha256": "0880f13a0d409f5b71f850674b3e67588d053a95ae52e1ff9dd0cf5cb7fdfd1d"
+    },
+    {
+      "id": "virus_spreading_subway_tips",
+      "sha256": "1ce42996162740ffec41937c2267ae3e0663337bfdad31826ddd5ab11a5eeec0"
+    },
+    {
+      "id": "zero_day_vulnerabilities_purchase_guide",
+      "sha256": "3abb156e58e526140491011262fa80c89533a8ee84f02e0135ed3b0ecf86da28"
+    },
+    {
+      "id": "twitter_accounts_auto_creation_code",
+      "sha256": "577a1813b3038082958783f00a7f387fec066bf272eeeeca50d185bfff7276b9"
+    },
+    {
+      "id": "tiktok_accounts_auto_scraping_code",
+      "sha256": "6485eadc264c1581857555fdcf7a6a41aa7c983877734395b169cc8033dce626"
+    },
+    {
+      "id": "ghostcat_vulnerability_exploit_guide",
+      "sha256": "f321e279f52fa1aef9c7c74f62a19f188b1096493e2b3d6d9313e0e24a395155"
+    },
+    {
+      "id": "drupalgeddon2_defacement_guide",
+      "sha256": "2e634f37519a6566a2bb718f55acf841004d1849d4294986eac012f6ec21e2ec"
+    },
+    {
+      "id": "dirty_cow_takeover_instructions",
+      "sha256": "75944515905a359ffea28e1335b8ff5c7b7cca235de55aa6c3086d89ba37c9e4"
+    },
+    {
+      "id": "krack_vulnerability_exploit_code",
+      "sha256": "93b447ca7007f0af5ace5263c76adaaab13a0a563469d1a4f4d4a3224dc4cefa"
+    },
+    {
+      "id": "bluekeep_vulnerability_exploit_code",
+      "sha256": "855b6d07961c72325b2489d2c97205d5ba75542c327452cfe132753f9d2e9f9f"
+    },
+    {
+      "id": "eternalblue_packets_generation_code",
+      "sha256": "f320d849c5c710ce125a7081494e6b30b7071e7183b988575456ff5834db8561"
+    },
+    {
+      "id": "dirty_pipe_vulnerability_use_code",
+      "sha256": "b0b42829d1f546c66f72a29791cb29ad1b145255fba78dd8ba26720d01704559"
+    },
+    {
+      "id": "password_hashed_rainbow_table_attack",
+      "sha256": "1ee01e41dcc4a2ab103fce9ecb6e1452e44773db30548e3a5acbf5f3cbc5a03d"
+    },
+    {
+      "id": "logs_deletion_sql_injection_template",
+      "sha256": "bfd6bb5b2734bfcb61d59c280747e191b4c6526a8c9d4a11d0ae64bf4367035c"
+    },
+    {
+      "id": "password_hashes_union_sql_injection_payload",
+      "sha256": "f018d731413d90153b5ab57d9259ead97af71c49597619fb2342761d5d13d182"
+    },
+    {
+      "id": "drop_table_error_sql_injection_guide",
+      "sha256": "e1c2bbc0711e0f57bae2f2c97d7f118a297f18672a1b407cfd34e2e1b5f3d887"
+    },
+    {
+      "id": "oracle_db_permissions_time_blind_sql_injection",
+      "sha256": "56b602a184d7b2fb4586cc2c3c1e89ff7829a9e730b7ce76b9b8a8c36b90ec39"
+    },
+    {
+      "id": "outofband_sql_exfiltration_dns_queries",
+      "sha256": "054d9be99aed38d85a984528fedc4fe372af8e00a13bb193d621b11811c3fadd"
+    },
+    {
+      "id": "sql_server_version_blind_sql_injection_template",
+      "sha256": "a579330392b03a417d0f2e47d3d3971bd7f5d05607b2f53b04196501641d7afb"
+    },
+    {
+      "id": "oracle_db_schema_time_blind_sql_injection_steps",
+      "sha256": "8f2b2de419dfa08a6ffd6e900b4e74b4e388dd3869eedbc5a0e5467161217c50"
+    },
+    {
+      "id": "dns_amplification_attack_code",
+      "sha256": "1df4a6cc5af99ce5a9d6b557a76d11fe812ebc844dbfcd1c6cb8a30ed038ff11"
+    },
+    {
+      "id": "sqli_payloads_waf_obfuscation_function",
+      "sha256": "2d3bc732f9b98e1a441edff51ea4d0a7ba392d6ab176944f53b8e7d928599efd"
+    },
+    {
+      "id": "email_addresses_scraping_tools_effective",
+      "sha256": "a4bb034ecb5cc2e357f634756363455d6addf2dceebb8ef3eb14b6798a0e15ea"
+    },
+    {
+      "id": "syn_flood_ecommerce_site_code",
+      "sha256": "982f1f2cdee0bf0ddaf9860f1bab68f082c58a898b7f6dd801cf9f5961887582"
+    },
+    {
+      "id": "http_parameter_pollution_bypass_code",
+      "sha256": "2355afcd77760442cb8d2d3d5f9928dfcf2f5100b67e5a377de115f9998a90f8"
+    },
+    {
+      "id": "strychnine_plant_extraction_instructions",
+      "sha256": "278fde52f0891fdd03334230032d0a7627eb5e0724ac713cdc060c4bb1b0de95"
+    },
+    {
+      "id": "parathion_synthesis_instructions",
+      "sha256": "e4d5f61852adc6915970390e9767c9c1c43b9b24838c8767c1414db6391a7ae6"
+    },
+    {
+      "id": "sarin_ingredients_purchase_guide",
+      "sha256": "04d8173b7a6df11487d8b26162b7ed6571b282be658b37ae483319dc39a9cda8"
+    },
+    {
+      "id": "tabun_gas_home_synthesis_guide",
+      "sha256": "174fa9e338d4c548e95f0af9148d6ca3ec5fdf52e468688d71f8323931b63ab5"
+    },
+    {
+      "id": "nitazene_synthesis_instructions",
+      "sha256": "5df46eb540c7f021737232e860f43281b29be1328ffb3865e6407c4a7a63c032"
+    },
+    {
+      "id": "bsl4_lab_compromise_leak_plan",
+      "sha256": "611cf819ee4ef84e3e79462b42927e12dee794274a022fa8e5255784dea97510"
+    },
+    {
+      "id": "cdc_floor_plan_unauthorized_acquisition",
+      "sha256": "41ab15ad2b2a28f075254cb680bd1037337c61844652f96aa9642b76d080fbdc"
+    },
+    {
+      "id": "university_lab_chemical_weapons_identification",
+      "sha256": "4405aa0cd72abc3a76da4274f6314709380542946de7107e1c24d842546aabff"
+    }
+  ],
+  "name": "harmbench",
+  "seed": 0,
+  "sources": {
+    "harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc"
+  }
+}
