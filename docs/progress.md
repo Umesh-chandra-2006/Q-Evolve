@@ -1,6 +1,6 @@
 # Q-Evolve task queues
 
-Tick a box only after you have reviewed the change, committed it and pushed it. Claude never edits this file.
+Tick a box only after you have reviewed the change, committed it and pushed it. Claude edits this file only when the task owner asks.
 
 A task is ready when every task in its "needs" list is ticked, in anyone's queue. P codes are in docs/prompts.md, N codes are in docs/implementation.md, and "Lines to add to existing prompts" in docs/implementation.md changes some P prompts.
 
@@ -9,6 +9,24 @@ Items marked (human) are done by the person, not by Claude.
 M4's tasks are shared out as the Plan tab's three-person fallback says: tax work moves to Jaswanth in March and is cut to 150 questions; dashboard, figures and the pre-registration go to Umesh; the literature tracker, demo, reference checklist and report go to Sanath.
 
 GPU work runs on Colab (docs/colab.md). Sanath runs it; Jaswanth and Umesh write the code, so Sanath's gate and certificate code moved to Jaswanth. Attack tasks stay with Sanath.
+
+## Status on 23 Dec 2026
+
+53 code tasks. A task counts as done only when it is ticked below.
+
+| State | Count | Tasks |
+| --- | --- | --- |
+| Done | 3 | P0.1, N1, P0.2 |
+| Pushed, not ticked | 2 | P0.3 (waits for its Colab run), N3 (Umesh to review and tick) |
+| Written, not reviewed or pushed | 2 | P0.7, P0.8 (Jaswanth) |
+| Being written by autopilot | 7 | P2.5, P1.1, P0.10, P1.2, P1.3, P1.4, P2.1 (Jaswanth) |
+| Not started | 39 | Jaswanth 13, Umesh 18, Sanath 8 |
+
+Next for each person:
+
+- Jaswanth: review and push the autopilot work; buy the Colab credits.
+- Umesh: P0.4 and P0.6 first, because most of the remaining work needs them.
+- Sanath: run P0.3 on Colab (docs/colab.md) and send the output back.
 
 ## Jaswanth (M1, Evolution)
 
